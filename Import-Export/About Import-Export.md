@@ -1,5 +1,6 @@
 ## **Import/Export**
 You can export JSON files containing data of your agents, flows or tools and later use them during import.
+Also you can perform export for whole database volume.
 
 ## ⚠️**Notes on Exporting/Importing Flows**
 
@@ -9,6 +10,6 @@ LLMs API keys are being ignored during export/import process. They must be set m
 
 ---
 ## **In this topic:**
-[Exporting flows](<../wiki/Exporting-flows>)
+[Importing/Exporting flows](<../wiki/Importing-Exporting-flows>)
 
-[Importing flows](<../wiki/Importing-flows>)
+[Importing/Exporting database volume](<../wiki/Importing-Exporting-database-volume>)

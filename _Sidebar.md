@@ -64,6 +64,7 @@
 - [[Webhook_Developer_Guide|Webhook_Developer_Guide]]
 - [[Webhook_User_Guide|Webhook_User_Guide]]
 - [[Subflow Node|Subflow-Node]]
+- [[Web Scraper Node|Web-Scraper-Node]]
 - [[End Node|End-Node]]
 - [[Group|Group]]
 
@@ -107,8 +108,8 @@
 
 ## Import-Export
 - [[About Import-Export|About-Import-Export]]
-- [[Exporting flows|Exporting-flows]]
-- [[Importing flows|Importing-flows]]
+- [[Importing/Exporting flows|Importing-Exporting-flows]]
+- [[Importing/Exporting database volume|Importing-Exporting-database-volume]]
 
 ## GUIDES
 ### Cookbook For Flow Creation
