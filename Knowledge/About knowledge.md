@@ -2,7 +2,7 @@
 
 Agents can be enhanced with external documents and data through **Knowledge Sources**, allowing them to reference structured or unstructured information **before generating responses**. This is especially helpful for giving agents access to domain-specific materials, manuals, reports, or other context that they weren’t trained on.
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/About_Knowledge.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/About_knowledge.png)
 
 ## **Why Use Knowledge Sources?**
 
