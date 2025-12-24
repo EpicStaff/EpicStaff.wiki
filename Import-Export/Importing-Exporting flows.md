@@ -2,7 +2,7 @@
 
 Flow export can be performed by selecting **Export** option from context menu of flow:
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Exporting_Flows.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Exporting_flows.png)
 
 The exported JSON file will be downloaded on your device.
 
@@ -23,7 +23,7 @@ To import flow you need to do next steps:
 1. Open flows page  
 2. Click **import** button
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Importing_Flows.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Importing_flows.png)
 
 3. Use file selector to choose import JSON  
 4. Confirm file upload

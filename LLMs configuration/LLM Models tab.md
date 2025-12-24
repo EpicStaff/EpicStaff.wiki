@@ -56,7 +56,7 @@ To make agents actually use a model:
 3. **Click** the cell  
     A small window will appear → select the model you want to assign
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_4.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_5.png)  
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_4.png)
 
 ## **Why This Is Important**
 

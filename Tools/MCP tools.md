@@ -7,7 +7,7 @@ You can create configurations for connecting MCP tools to agent.
 1. Go to the **Tools** page ('MCP' tab) and click the **“Create MCP Tool”** button in the top right corner.  
 2. A modal window will open with the following fields:
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_Tools_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_tools_1.png)
 
 #### **Configuration Fields:**
 * **Name** - Unique identifier for this MCP tool configuration **(required)**
@@ -23,7 +23,7 @@ You can create configurations for connecting MCP tools to agent.
 * To **edit**, hover over the tool and click **Configure**  
 * To **delete**, hover and click the **× (cross)** icon
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_Tools_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_tools_2.png)
 
 ---
 
@@ -34,6 +34,6 @@ You can create configurations for connecting MCP tools to agent.
 3. In the popup, switch to the **Custom Tools** tab  
 4. Select the tool you want to assign from the list
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_Tools_3.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/MCP_tools_3.png)
 
 Read how to create and configure agents here: [Staff](<../wiki/About-Staff>)

@@ -7,9 +7,9 @@ They act like named containers that store values (such as text, numbers, or outp
 ## **Where and how are variables used?**
 
 Variables are used in multiple parts of the flow system: 
-* 1. Domain
-* 2. Input map
-* 3. Output path
+* Domain
+* Input map
+* Output path
 
 ## **Summary: Key Rules for Variables**
 
