@@ -77,7 +77,7 @@
 - [[Using variables in projects|Using-variables-in-projects]]
 - [[Variables in python code (main)|Variables-in-python-code-(main)]]
 - [[File variables|File-variables]]
-- [[organization-variables|organization-variables]]
+- [[Organization-variables|organization-variables]]
 - [[Missing Variables|Missing-Variables]]
 
 ## Human Input
