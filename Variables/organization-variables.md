@@ -85,7 +85,7 @@ POST /api/organization-users/
 ```bash
 curl -X POST http://localhost:8000/api/organization-users/ \
   -H "Content-Type: application/json" \
-  -d '{"name": "john_doe"}'
+  -d '{"name": "john_doe", "organization": "1"}'
 ```
 
 ---
@@ -111,6 +111,18 @@ POST /api/graph-organizations/
 - If a variable is removed from the flow domain, it will be automatically removed from persistent storage
 
 **Example**
+
+* Variables in domain:
+```json
+{
+  "api_calls": 0,
+  "total_credits": 1,
+  "user_credits": 5,
+  "last_login": null
+}
+```
+
+* CURL request:
 ```bash
 curl -X POST http://localhost:8000/api/graph-organizations/ \
   -H "Content-Type: application/json" \
