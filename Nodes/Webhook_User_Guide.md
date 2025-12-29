@@ -22,10 +22,10 @@ The process involves five main steps:
 ---
 ### Step 1: Get Ngrok key
 
-1. Go to ngrok ([website](<https://ngrok.com/>))
+1. Go to ngrok [website](<https://ngrok.com/>)
     1.1. If you are using it first time, you will need to **sign up**. 
     1.2. If you already have an account, use **log in** option
-2. Go to ([dashboard](https://dashboard.ngrok.com/get-started/setup/)) page.
+2. Go to [dashboard](https://dashboard.ngrok.com/get-started/setup/) page.
 3. Look for **ngrok config add-authtoken Here-Is-Your-Ngrok-Key** line. Copy the key.
 
 
