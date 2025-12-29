@@ -12,16 +12,17 @@ The `WebhookTriggerNode` is a special node you add to your graph. It serves two 
 
 ## How to Set Up Your Webhook
 
-The process involves two main steps:
-1.  **In the Graph Editor:** Add and configure the `WebhookTriggerNode`.
-2.  **In Your External Service:** Get the public URL and send data to it.
+The process involves three main steps:
+1.  **Set up Ngrok API key** ([learn more](<https://ngrok.com/>)).
+2.  **In the Graph Editor:** Add and configure the `WebhookTriggerNode`.
+3.  **In Your External Service:** Get the public URL and send data to it.
 
 ---
 
 ### Step 1: Provide Ngrok key to system
 
 Setting up webhook functionality requires rebuilding webhook image. 
-Also, you will need to create **ngrok** key ([learn more](<https://ngrok.com/>)).
+Also, you will need to create **ngrok** key. You can get it ([here](<https://ngrok.com/>)).
 
 Set up webhooks by following next steps:
 1. Open file <your_path_to_epicstaff_repositry>/EpicStaff/src/.env
