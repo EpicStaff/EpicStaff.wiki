@@ -41,7 +41,7 @@ Again, this tab works the same way. Voice models are used for **speech synthesis
 Once you’ve added models, you can:
 
 * **Edit / Configure** (change name,API key or temperature)  
-  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_3.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_2.png)
 
 * **Delete** (remove from the system)
 
@@ -56,7 +56,7 @@ To make agents actually use a model:
 3. **Click** the cell  
     A small window will appear → select the model you want to assign
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_4.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_3.png) ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_4.png)
 
 ## **Why This Is Important**
 

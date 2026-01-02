@@ -5,11 +5,12 @@
 - [[EpicStaff – Hybrid Setup Guide (Local+Docker)|EpicStaff-–-Hybrid-Setup-Guide-(Local+Docker)]]
 - [[Installation Instructions|Installation-Instructions]]
 - [[MacOS Launch Instructions (Manual)|MacOS-Launch-Instructions-(Manual)]]
+- [[Podman Instructions (Manual)|podman-setup]]
 
 ## LLMs configuration
 - [[How to set up models|How-to-set-up-models-(Required-step)]]
-- [[LLM Models tab|LLM-Models-tab]]
 - [[Quickstart Setup (OpenAI)|Quickstart-Setup-(OpenAI)]]
+- [[LLM Models tab|LLM-Models-tab]]
 
 ## Staff
 - [[About Staff|About-Staff]]

@@ -1,6 +1,6 @@
 ## **MCP Tools**
 
-You can create configurations for connecting MCP tools to agent.
+You can create configurations for connecting MCP (Model Context Protocol) tools to agent.
 
 ### **How to create MCP tool config**
 

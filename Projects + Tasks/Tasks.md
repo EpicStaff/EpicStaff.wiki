@@ -70,7 +70,7 @@ You can provide JSON for task’s **output model** that LLM will generate.
         "answer":{
             "type":"string",
             "description":"answer of LLM"
-            },
+            }
     },
     "required":["answer"]
 }
