@@ -28,7 +28,7 @@ The process involves five main steps:
 2. Go to [dashboard](https://dashboard.ngrok.com/get-started/setup/) page.
 3. Look for **ngrok config add-authtoken Here-Is-Your-Ngrok-Key** line. Copy the key.
 
-
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/webhook_1.png)
 
 ### Step 2: Provide Ngrok key to system
 
@@ -61,6 +61,8 @@ Performing these steps will allow you to use webhook node.
 4.  Select the node to configure its built-in Python code.
 5.  Connect the `WebhookTriggerNode` to the next node in your workflow (e.g., an 'Project Node' or a 'Python Node') More info about nodes [[here|About-Nodes]].
 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/webhook_2.png)
+
 #### Understanding the Node's Python Code
 
 The Python code inside the `WebhookTriggerNode` is designed to process the data sent to your webhook.
@@ -90,7 +92,7 @@ def main(trigger_payload):
     "original_payload": trigger_payload
 }
 ```
-
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/webhook_3.png)
 
 ### Step 4: Get Your Public Webhook URL
 The webhook service generates a unique public URL for you. You need to combine this Base URL with your Trigger ID.
@@ -119,7 +121,7 @@ You can use a simple curl command from your terminal to test it:
 
 #### Replace with your actual URL and desired JSON data
 ```
-curl -X POST "[https://your-unique-subdomain.ngrok-free.dev/webhooks/1/](https://your-unique-subdomain.ngrok-free.dev/webhooks/1/)" \
+curl -X POST "https://your-unique-subdomain.ngrok-free.dev/webhooks/1" \
 -H "Content-Type: application/json" \
 -d "{\"event\": \"test\", \"user\": \"test_user\"}"
 ```
