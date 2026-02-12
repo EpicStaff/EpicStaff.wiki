@@ -14,7 +14,7 @@ A Python Node lets you run custom Python code inside your flow. Use it when you 
 
 When you add a Python Node, you’ll see these fields:
 
-| Field | ‘What it does |
+| Field | What it does |
 | ----- | ----- |
 | Node name | A unique name for this node inside the flow (helps you identify it) |
 | Input map | Defines which flow variables are passed into your Python main() function |

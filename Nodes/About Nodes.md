@@ -12,6 +12,7 @@ Each flow is made up of **nodes**, which are the building blocks of automation. 
 * File Extractor Node
 * Audio Extractor Node
 * Webhook Trigger Node
+* Telegram Trigger Node
 * Subflow Node
 * Web Scraper Node
 * End Node
@@ -32,9 +33,13 @@ Each flow is made up of **nodes**, which are the building blocks of automation. 
 
 [Audio-to-Text Node](<../wiki/Audio-to-Text-Node>)
 
-[Webhook_Developer_Guide](<../wiki/Webhook_Developer_Guide>)
+[Webhook Developer Guide](<../wiki/Webhook_Developer_Guide>)
 
-[Webhook_User_Guide](<../wiki/Webhook_User_Guide>)
+[Webhook User Guide](<../wiki/Webhook_User_Guide>)
+
+[Telegram Node Developer Guide](<../wiki/Telegram_Node_Developer_Guide>)
+
+[Telegram Node User Guide](<../wiki/Telegram_Node_User_Guide>)
 
 [Subflow Node](<../wiki/Subflow-Node>)
 
