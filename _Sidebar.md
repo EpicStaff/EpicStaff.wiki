@@ -64,6 +64,8 @@
 - [[Audio-to-Text Node|Audio-to-Text-Node]]
 - [[Webhook Developer Guide|Webhook_Developer_Guide]]
 - [[Webhook User Guide|Webhook_User_Guide]]
+- [[Telegram Node Developer Guide|Telegram_Node_Developer_Guide]]
+- [[Telegram Node User Guide|Telegram_Node_User_Guide]]
 - [[Subflow Node|Subflow-Node]]
 - [[Web Scraper Node|Web-Scraper-Node]]
 - [[End Node|End-Node]]

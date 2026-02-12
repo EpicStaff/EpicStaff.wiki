@@ -25,14 +25,14 @@ When you add a Telegram Trigger Node, you’ll see these fields:
 
 
 #### **Step 2: Set up telegram bot**
-You need to create ([Telegram bot](<https://core.telegram.org/bots>)) that will be used to trigger flows.
+You need to create [Telegram bot](<https://core.telegram.org/bots>) that will be used to trigger flows.
 
 #### **Step 3: Set up Telegram Trigger node**
 1. **Create node** in your flow
 2. Provide **Telegram bot key** into node
 3. Select **Fields for output** that will be stored as variables after node execution
 
-Fields for output will mock data from Telegram API. You can learn more ([here](<https://core.telegram.org/bots/api#available-types>)) it.
+Fields for output will mock data from Telegram API. You can learn more [here](<https://core.telegram.org/bots/api#available-types>) it.
 Variable can be saved only if checbox in front of it is checked and variable path provided. Unchecked variables or variables without path won't be saved.
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/tg_node.png)
