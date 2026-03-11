@@ -1,6 +1,6 @@
 ### **Python Tool Configurations**
 
-You can create configuratons for custom python tools.
+You can create configurations for custom python tools.
 
 #### **How to configure a custom python tool:**
 
@@ -10,13 +10,13 @@ You can create configuratons for custom python tools.
 
 #### **The configuration form separated in 2 tabs:**
 
-- **Configurations** (completed configurations for tool that includes all specified fiedls)  
+- **Configurations** (completed configurations for tool that includes all specified fields)  
 - **Fields** (fields (input parameters) for tool)
 
 ![tabs](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_1.png)
 
 #### **Creating fields**
-To start creating new field click on **\+** button on 'fiedls tab'
+To start creating new field click on **\+** button on 'fields tab'
 
 ![fields](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_2.png)
 
@@ -26,18 +26,18 @@ Configuration-field creation form contains next fields:
 | **Field Name** | The **Name** is the name of a parameter that your custom Python function **(main()**) expects. It **must exactly match** the parameter name in your function signature |
 | **Description** | **Optional**, a short explanation of what the input represents or how the user should fill it in |
 | **Field Type** | Type of input data that will be used within tool's python code |
-| **Required field** | **Optional**, requried inputs should be marked as **"Requiered"**, if the tool won’t work without it |
+| **Required field** | **Optional**, required inputs should be marked as **"Required"**, if the tool won’t work without it |
 | **Secret (password input)** | **Optional**, use this parameter to set input type to **"password"**, works only with Text field type |
 
 #### **Creating configurations**
-To start creating new field click on **\+** button on 'fiedls tab'
+To start creating new field click on **\+** button on 'fields tab'
 
 ![configs](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_3.png)
 
 Configuration-field creation form contains next fields:
 | Field | Description |
 | ----- | ----- |
-| **Configuration Name** | Name for currect configuration, must be unique within same tool, **required** |
+| **Configuration Name** | Name for current configuration, must be unique within same tool, **required** |
 | **Configuration values** | List of all fields specified for this tool, you need to input values in them |
 ---
 
