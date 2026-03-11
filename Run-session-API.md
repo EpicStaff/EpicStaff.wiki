@@ -9,7 +9,7 @@ Starts a new session for a given flow.
 * Accepts flow variables and files.  
 * Returns a unique session\_id for tracking.  
 * Enforces a 15 MB total file size limit.  
-* Flow variables have higher priority over flow domain variables and will override those that has same key.
+* Flow variables have higher priority over flow domain variables and will override those that have the same key.
 
 ---
 
