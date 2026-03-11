@@ -58,7 +58,7 @@ Example Types:
   }
 }
 ```
-Why it's useful: Defining type in JSON schema allows agent to better uderstand which type of data should be provided as input. This will allow to avoid errors when calling the tool.
+Why it's useful: Defining type in JSON schema allows agent to better understand which type of data should be provided as input. This will allow to avoid errors when calling the tool.
 
 * **Description**
 
