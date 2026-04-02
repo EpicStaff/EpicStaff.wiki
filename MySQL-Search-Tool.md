@@ -2,9 +2,7 @@
 
 ## What this tool does
 
-This tool **runs an SQL query against a MySQL database** and returns the results.
-
-It is designed with **safety checks** to prevent dangerous or unintended database operations, especially when running in **read-only mode**.
+This tool **runs an SQL query in a MySQL database** and gives back the results for your agentic workflows. As an AI powered DB search tool has safety checks to stop dangerous database actions, especially when you use it as a **read-only mode**.  
 
 ## Inputs
 
@@ -32,14 +30,14 @@ DB_URI = "mysql+pymysql://root:secret@mysql_container:3306/mysql"
 ## How access is controlled
 
 - The database connection is defined internally by the system
-- A special **read-only mode** may be enabled
+- A special **read-only mode** may be enabled to ensure safe LLM SQL integration
 - In read-only mode:
   - **Only `SELECT` queries are allowed**
   - Any attempt to modify data will be blocked
 
 ## What this tool can do
 
-- Run `SELECT` queries to retrieve data
+- Run `SELECT` for safe AI data extraction from database tables
 - Run other SQL commands **only if read-only mode is disabled**
 - Return query results as structured data
 - Inform you when a query succeeds but returns no data
@@ -99,7 +97,7 @@ Multiple statements are not allowed.
 ```
 
 **Meaning:**
-- Only one SQL statement is permitted per request
+- The tool allows only one SQL command per request
 - Queries separated by `;` are rejected
 
 ### Invalid SQL syntax
@@ -140,14 +138,14 @@ Only SELECT queries are allowed in read-only mode (got <COMMAND>).
 
 ## Safety notes
 
-- Only **one SQL statement** is allowed per request
-- Read-only mode strictly limits allowed operations
+- To support security of enterprise database only **one SQL statement** is allowed per request
+- Read-only mode strictly limits what your LLM agents can do
 - All queries are validated before execution
 - Errors are returned instead of crashing the system
 
 ## When to use this tool
 
-Use this tool when you:
+Use this tool during multi agent orchestration when you:
 - Need to search or retrieve data from MySQL
 - Want controlled and validated database access
 - Are working in a read-only or restricted environment
