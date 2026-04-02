@@ -23,7 +23,7 @@ Only files inside this folder or its subfolders can be read.
 
 ## Inputs
 
-The tool requires **at least two things**:
+The tool requires **at least two things**to run in your agentic workflows:
 
 1. **File path**
    - Path to an existing text file
@@ -44,7 +44,7 @@ Optional:
 
 - Read one or more lines from a text file
 - Display line numbers alongside content
-- Read safely inside restricted environments
+- Read safely inside restricted environments during multi agent orchestration
 - Prevent access to system or external folders
 
 ## What this tool cannot do
@@ -155,7 +155,7 @@ Didn't manage to read the file. Unexpected exception occurred: ...
 
 - The tool is **read-only**
 - Files are not modified in any way
-- Access outside the permitted folder is blocked
+- Access outside the permitted folder is blocked for your LLM agents
 - Line numbers are validated to prevent errors
 
 ## When to use this tool
