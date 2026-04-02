@@ -2,7 +2,7 @@
 
 ## What this tool does
 
-This tool **runs a command in the system command line** and returns the result.
+This tool **runs a command in the system command line** gives back the result for your agentic workflows.
 
 It shows:
 - What the command printed normally (output)
@@ -20,7 +20,7 @@ The tool requires **one thing**:
 
 ## What this tool can do
 
-- Run command-line instructions
+- Run command-line instructions during multi agent orchestration
 - Capture normal output from commands
 - Capture error messages from commands
 - Help inspect system behavior or tool responses
