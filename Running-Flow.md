@@ -38,13 +38,15 @@ You can find out more about nodes and how to manage them here: [Nodes](?tab=t.ib
 2. A popup will appear with node types  
 3. Navigate the tabs and click the type you want to add
 
-The node will be placed on the canvas. You can **drag to reposition it** as needed.
+The node will be placed on the canvas. You can **drag and drop to reposition it** as needed.
 
 For better navigation you can click on the magnifying glass icon, then you will see the list of all nodes present on your canvas. Click on any node and you will be redirected to it.
 
 ---
 
 ## **Step 4: Connect the nodes (Define the Flow)**
+
+As a drag and drop flow builder, the platform lets you connect nodes easily.
 
 1. **Click and drag** from one node’s output port to another node’s input  
 2. Arrows will appear between them  
@@ -66,7 +68,7 @@ To delete a node: click it, then use the delete key or the trash icon.
 
 ## **Step 5: Configure each node**
 
-Each node has **its own settings**:
+In flow-based programming, each node needs **its own setup**. 
 
 * Click on a node to open its configuration panel  
 * You can:
@@ -92,7 +94,7 @@ You will be redirected to the **Run Session Page**, where you can watch your flo
 
 ## **Step 7: What happens during execution?**
 
-As your flow runs:
+For each Project Node in your agentic flow, you can see exactly what happens: 
 
 * You’ll see nodes activate one by one, **in the defined order**  
 * For each **Project Node** (agent task):
@@ -118,7 +120,7 @@ As your flow runs:
 
 Each time you run a flow, it creates a **session** – a full log of what happened.
 
-You can find past sessions in two places:
+You can find past sessions for your automated pipeline in two places:
 
 1. On the Run Page: click the **Sessions** button (top right)  
    ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_11.png)  
