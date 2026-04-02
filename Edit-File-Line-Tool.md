@@ -19,7 +19,7 @@ Only files inside this folder or its subfolders can be edited.
 
 ## Inputs
 
-The tool requires **four things**:
+The tool requires **four things** to run in your agentic workflows: 
 
 1. **File path**
    - Path to an existing file
@@ -131,7 +131,7 @@ There was an error writing to file <name>: ...
 
 - The tool edits files **in place**
 - Incorrect line numbers will not modify the file
-- Content validation helps prevent unintended changes
+- Content validation helps prevent mistakes for your LLM agents.
 - Access outside the permitted folder is blocked
 
 ## When to use this tool
