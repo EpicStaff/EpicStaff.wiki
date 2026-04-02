@@ -1,8 +1,8 @@
 **About Staff**
 
-Staff in EpicStaff are your workers, agents — virtual helpers, who will bring to life any idea you have. This is where you define the intelligent agents that will perform tasks in your project. 
+Staff are the autonomous-agents that work in your project. The Staff page is where you build custom AI agents and set up what they do. 
 
-When you open the Agents page, you'll see a table listing all the agents in your project. Each **row** represents a separate **agent**. Each **column** contains a specific property of the agent, which you can edit directly in the table by **doubleclicking** the cell you want to modify.
+The Agents page shows a table of all agents in your project. Each row is one agent, and each column is a setting. Double-click any cell to change it right in the table. 
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/About_Staff.png)
 
@@ -16,9 +16,7 @@ There are **two ways to create and manage agents**:
 To successfully create an agent, the following fields are **required**:  
  **Agent Role**, **Goal**, and **Backstory**.
 
-To ensure the agent can actually perform tasks in a flow, you also need to assign an **LLM model** (under **Agent LLM**).
-
-All other fields are optional and can be customized later.
+For the agent to run tasks in a flow, you must also pick a model in the Agent LLM field. All other fields are optional and you can update them later. 
 
 ---
 ## **In this topic:**
