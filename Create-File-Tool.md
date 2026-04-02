@@ -18,7 +18,7 @@ Files can be created in this folder or **any of its subfolders**.
 
 ## Inputs
 
-The tool requires **one thing**:
+The tool needs **one thing** to run in your agentic workflows:
 
 - **File path**
   - Path where the file should be created
@@ -30,7 +30,7 @@ The tool requires **one thing**:
 - Create a new empty file
 - Automatically create missing folders in the path
 - Prevent overwriting existing files
-- Work safely inside restricted environments
+- Work safely inside restricted spaces during multi agent orchestration
 - Protect system folders from modification
 
 ## What this tool cannot do
@@ -88,7 +88,7 @@ Didn't manage to create a file. Unexpected exception occurred: ...
 
 ## Safety notes
 
-- The tool blocks access to system folders
+- The tool blocks access to system folders for your LLM agents 
 - Attempts to use paths like `../` are rejected
 - Existing files are protected from being overwritten
 
