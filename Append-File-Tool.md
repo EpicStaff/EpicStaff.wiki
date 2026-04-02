@@ -2,8 +2,7 @@
 
 ## What this tool does
 
-This tool **adds text to the end of an existing file**.  
-It does **not replace** the file — it only appends new text at the bottom.
+As part of the extensible agent backend, this tool adds text to the end of a file you already have. It does not replace the file. It only puts new text at the bottom. It works safely inside a specific folder and cannot be written anywhere else. 
 
 It is designed to work safely inside a limited folder and **will not write anywhere else**.
 
@@ -33,7 +32,7 @@ The tool requires two things:
 - Append text to an existing file
 - Keep the original content unchanged
 - Work safely inside restricted environments (e.g., containers)
-- Prevent accidental or malicious access to system files
+- Prevent accidental access to system files during multi agent orchestration
 
 ## What this tool cannot do
 
