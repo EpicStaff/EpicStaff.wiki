@@ -3,7 +3,9 @@
 POST /api/run-session/
 
 ## **Description**
-
+ 
+This endpoint starts a new session for a specific flow in the workflow execution engine. 
+ 
 Starts a new session for a given flow.
 
 * Accepts flow variables and files.  
@@ -59,7 +61,7 @@ response \= requests.post(url, data\=data, files\=files)
 ```
 ## **Usage in Flow**
 
-* Files' data will be available by using variables.files, which is DotDict object that consists of file objects.  
+* You can access file data in your agentic workflows using variables.files. This is a DotDict object that holds the file objects 
 * To access each file individually you can use variables.files.{key} where {key} is form key for this file.  
 * Each file object has 3 variables:  
   * data \- base64 encoded file data  
