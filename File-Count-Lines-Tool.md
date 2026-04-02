@@ -1,4 +1,4 @@
-# File Count Lines Tool
+ File Count Lines Tool
 
 ## What this tool does
 
@@ -18,7 +18,7 @@ Only files inside this folder or its subfolders can be read.
 
 ## Inputs
 
-The tool requires **one thing**:
+The tool requires **one thing** to run in your agentic workflows:
 
 - **File path**
   - Path to an existing file
@@ -29,7 +29,7 @@ The tool requires **one thing**:
 - Count the number of lines in a text file
 - Automatically detect common text encodings
 - Work with many language and regional formats
-- Safely read files in restricted environments
+- Safely read files in restricted environments during multi agent orchestration
 
 ## What this tool cannot do
 
