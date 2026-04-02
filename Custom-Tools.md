@@ -1,6 +1,6 @@
 ## **Custom Tools (Python)**
 
-Custom tools allow users to build their own Python-based functions and assign them to agents. These tools are helpful when built-in options are not enough for specific logic or data handling.
+Custom tools allow users to build their own Python-based functions and assign them to agents. These tools help when built-in options cannot do specific tasks in the extensible agent backend.
 
 ### **How to create a custom tool**
 
@@ -79,7 +79,7 @@ Example Descriptions:
   }
 }
 ```
-Why it's useful: Defining description in JSON schema allows agent to better uderstand which data should be provided to specific tool field. This will allow to avoid errors when calling the tool.
+Why it's useful: Defining description in JSON schema helps the LLM agents with tools understand what data to send to each field. This will allow to avoid errors when calling the tool.
 
 * Requried inputs should be added to **"Requiered"** list, if the tool won’t work without it:
 ```
