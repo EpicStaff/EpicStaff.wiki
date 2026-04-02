@@ -1,6 +1,6 @@
 ## **Creating an Agent via the “Create Agent” Modal**
 
-Another way to create an agent is by clicking the **“Create Agent”** button in the top right corner of the page. This opens a **modal window** with a form for entering the agent’s settings.
+Another way to create an agent is by clicking the **“Create Agent”** button in the top right corner of the page. This opens a **modal window** to set up your agent in the visual agent builder. 
 
 The form includes **almost the same fields** as in the table view — both the main properties and the advanced settings (normally hidden behind the gear icon).
 
@@ -14,9 +14,9 @@ Here are **all the fields** available in the modal:
 
 **Advanced Settings section**
 
-* Knowledge Source - Choose the data source the agent should rely on during execution
+* Knowledge Source - Pick the data source for RAG Knowledge.
 * Tools - defines the **capabilities** the agent can use to perform its tasks
-* Memory - enables the agent to store all information it gathers or generates during a single flow run. This memory is accessible to the user after execution and can be reviewed or deleted as needed
+* Memory - turns on agent memory it stores all information it gathers or generates during a single flow run. This memory is accessible to the user after execution and can be reviewed or deleted as needed
 * Cache *(Enable Response Caching)* - Caches the agent’s responses to avoid repeating expensive operations
 * Respect Context Window - Forces the agent to stay within the context limit of its model (prevents overly long responses or memory overflows)
 * Maximum Iterations - Sets the maximum number of steps the agent can take to think, use tools, and generate results during one flow run
