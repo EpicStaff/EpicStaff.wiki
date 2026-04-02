@@ -1,16 +1,16 @@
 ## **Built-in Tools**
 
-Built-in tools are ready-made tools available in the system. They are grouped by categories (e.g., Search, Text Processing, Communication, etc.) and can be attached to agents to extend their capabilities.
+Built-in tools are ready to use in the agentic UI framework. They are grouped by what they do, like Search or Text Processing. You can add them to your agents so they can do more things.
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_1.png)
 
 ### **Tool Configurations**
 
-Some tools require additional setup through configurations.
+Some tools need extra setup to work.
 
 #### **How to configure a built-in tool:**
 
-1. Hover your mouse over the tool.  
+1. Point your mouse at the tool.  
 2. Click the **“Configure”** button that appears.  
 3. A configuration form will open
 
