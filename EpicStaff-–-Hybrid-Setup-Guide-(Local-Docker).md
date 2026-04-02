@@ -1,7 +1,7 @@
 EpicStaff supports both Docker and Podman installation. You only need to install and use one of them.
 Choose whichever tool you prefer, then follow the corresponding setup instructions below.
 
-Hybrid Setup Guide (Local+Docker)
+# Hybrid Setup Guide (Local+Docker)
 
 ### **EpicStaff – Hybrid Setup Guide (Local \+ Docker)**
 
