@@ -1,6 +1,6 @@
 ## **What are tools — and why do agents need them?**
 
-**Tools** are external functions that agents can call during execution to do something beyond what the language model (LLM) can do on its own. Think of them as **plugins** or **extra capabilities** that extend the power of the LLM.
+**Tools** are external functions that agents use to do things the large language model(LLM) cannot do alone. They act as plugins that add new skills to your autonomous-agents. 
 
 ### **LLM vs. Tool:**
 
@@ -17,7 +17,7 @@
   * Search the web  
   * Interact with databases
 
-That’s where **tools** come in.
+ This is why LLM agents with tools are important in our modular memory/tools platform.
 
 ---
 ## **In this topic:**
