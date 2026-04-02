@@ -1,6 +1,6 @@
 ## **Project Main Page**
 
-Once your project is created, you’ll be redirected to its **main page**, which is divided into several key sections:
+Once your project is created, you’ll be redirected to its **main page**, of visual multi-agent builder which is divided into several key sections:
 
 * **Details** – General information and editable project properties.
 
