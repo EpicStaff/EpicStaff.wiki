@@ -32,7 +32,8 @@ DB_URI = "postgresql+psycopg2://postgres:secret@pg_container:5432/postgres"
 ## How access is controlled
 
 - The database connection is defined internally by the system
-- A **read-only mode** may be enabled
+- You can turn on a read-only mode to ensure safe LLM SQL integration
+
 
 ### Read-only mode rules
 
@@ -47,7 +48,7 @@ If read-only mode is disabled:
 
 ## What this tool can do
 
-- Execute `SELECT` queries to retrieve data
+- Execute `SELECT` queries for safe AI data extraction from database tables
 - Execute other SQL commands if read-only mode is disabled
 - Return query results as structured data
 - Inform you when a query succeeds but returns no rows
@@ -146,7 +147,7 @@ Only SELECT queries are allowed in read-only mode (got <COMMAND>).
 
 ## Safety notes
 
-- Only one SQL statement is allowed per request
+- To ensure security of enterprise database AI integration only one SQL statement is allowed per request
 - Read-only mode strictly limits database changes
 - Queries are validated before execution
 - Errors are returned instead of crashing the system
@@ -155,7 +156,7 @@ Only SELECT queries are allowed in read-only mode (got <COMMAND>).
 
 Use this tool when you:
 - Need to search or retrieve data from PostgreSQL
-- Want controlled and validated database access
+- Want to build database workflow automation with safe and controlled database access
 - Are working in a read-only or restricted environment
 - Need structured query results
 
