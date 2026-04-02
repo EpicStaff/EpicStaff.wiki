@@ -2,13 +2,13 @@
 
 ## What this tool does
 
-This tool **generates images from text prompts** using an AI model.
+This AI image generation tool makes images from text prompts using an AI model. 
 
-You describe **what you want to see**, and the tool creates one or more images based on your description.
+Describe what you want to see, and the text to image AI agent will generate for your agentic workflows.  
 
 ## Inputs
 
-The tool requires:
+The prompt to image tool requires:
 
 1. **Prompt**
    - A text description of the image you want
@@ -43,8 +43,8 @@ Optional settings:
 
 ## What this tool can do
 
-- Generate AI images from natural language prompts
-- Create multiple images at once
+- Make AI generated images for business from natural language prompts
+- Run as AI art generator to create many pictures at once
 - Return image URLs for download or display
 - Support different sizes and quality settings
 
@@ -109,7 +109,7 @@ Failed to generate image: <error message>
 
 ## Safety notes
 
-- Avoid prompting for harmful, illegal, or sensitive content
+- Do not ask the image generation tool for harmful, illegal, or sensitive content
 - Generated images are created by AI and may be unpredictable
 - Image URLs point to hosted results, download carefully
 
