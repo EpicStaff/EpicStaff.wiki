@@ -26,7 +26,7 @@ Configuration-field creation form contains next fields:
 | **Field Name** | The **Name** is the name of a parameter that your custom Python function **(main()**) expects. It **must exactly match** the parameter name in your function signature |
 | **Description** | **Optional**, a short explanation of what the input represents or how the user should fill it in |
 | **Field Type** | Type of input data that will be used within tool's python code |
-| **Required field** | **Optional**, required inputs should be marked as **"Required"**, if the tool won’t work without it |
+| **Required field** | **Optional**, required inputs should be marked as **"Requiered"**, if the tool won’t work without it |
 | **Secret (password input)** | **Optional**, use this parameter to set input type to **"password"**, works only with Text field type |
 
 #### **Creating configurations**
