@@ -1,6 +1,6 @@
 ## **Creating Agents via the Table View format** 
 
-Below is a breakdown of each column and its purpose:
+The table view in the agentic UI platform EpicStaff lets you set up multiple agents fast. Here is what each column does. 
 
 ### **Agent Role**
 
@@ -24,7 +24,7 @@ Below is a breakdown of each column and its purpose:
 
 ### **Allow Delegation**
 
-*What it is:* A checkbox that enables the agent to delegate tasks to other agents.  
+*What it is:* A checkbox that enables the agent to delegate tasks to other agents. Use this to scale multi-agent systems.
 *How to use it:* If checked, the agent can decide to pass on subtasks to other agents in the system or call other agents for help while performing its task.  
 *When to enable:* Useful for agents responsible for complex tasks (e.g., “Trip Planner” can delegate hotel search to another agent).
 
@@ -44,7 +44,7 @@ To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/H
 
 ### **Tools**
 
-This column defines the **capabilities** the agent can use to perform its tasks.
+This column defines the **capabilities** the LLM agent can use to perform its tasks.
 
 • Built-in Tools — tools that are part of the system by default (e.g., wikipedia, file read).
 
@@ -73,8 +73,8 @@ To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/H
 
 ### **Knowledge Source** 
 
-Choose the data source the agent should rely on during execution — e.g., web search, internal docs, or no external knowledge.  
-Read how to create knowledge source here: [Knowledge](<../wiki/About-knowledge>)
+Pick the data source for RAG Knowledge. It can be a web search, internal docs, or no external knowledge. 
+Read how to create a knowledge source here: [Knowledge](<../wiki/About-knowledge>)
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_8.png)
 
