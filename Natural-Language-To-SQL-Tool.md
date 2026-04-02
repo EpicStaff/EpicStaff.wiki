@@ -2,10 +2,7 @@
 
 ## What this tool does
 
-This tool lets you **ask questions in plain language** and automatically converts them into **SQL queries** that run against a live database.
-
-You do **not** need to know SQL.  
-You describe *what you want*, and the tool figures out *how to query the database*.
+This text to **SQL tool** lets you ask your database in **plain english**. It automatically changes your words into SQL queries that run on a live database. You just describe what you want, and the AI SQL generator figures out how to get the data for your agentic workflows. 
 
 ## Inputs
 
@@ -17,7 +14,7 @@ The tool requires **one thing**:
     - “Show me the last 10 users who signed up”
     - “How many orders were created this month?”
 
-⚠️ You also need to define next variables inside flow's domain:
+⚠️ You also need to set these variables inside the flow domain for the LLM SQL automation to work: 
 ```
 {
     "DB_URI":"uri-to-mysql-or-postgresql-database",
@@ -58,6 +55,7 @@ If read-only mode is disabled:
 - Return answers in plain text
 - Respect read-only safety restrictions
 - Automatically generate valid SQL queries
+- Work as an nl2sql 
 
 ## What this tool cannot do
 
@@ -122,7 +120,7 @@ Table 'orders' does not exist
 
 **Meaning:**
 - The requested table or column is missing
-- The database schema may be different than expected
+- The database structure might be different than the SQL query expects
 
 ### Unexpected error
 
@@ -137,7 +135,7 @@ An unexpected error occurred while processing your request.
 ## Safety notes
 
 - The tool connects to a **live database**
-- Read-only mode strictly limits database changes
+- Read-only mode strictly stops database changes during multi agent orchestration
 - All queries are generated and validated automatically
 - Results are returned as plain text only
 
@@ -145,7 +143,7 @@ An unexpected error occurred while processing your request.
 
 Use this tool when you:
 - Don’t know SQL
-- Need quick answers from a database
+- Need quick answers from a database using AI powered querying
 - Want a conversational way to query data
 - Are working in a restricted or read-only environment
 
