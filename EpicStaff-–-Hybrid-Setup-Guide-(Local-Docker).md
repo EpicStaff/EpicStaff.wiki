@@ -77,7 +77,7 @@ python main.py \--debug
 ```
 ### **2\. Django App**
 
-This handles the primary Django agent deployment and orchestration logic for the agentic UI platform.This is the main API and configuration gateway. It manages system configuration, state persistence, and acts as the central control hub connecting the agentic UI platform EpicStaff with all other microservices.
+This handles the primary Django agent deployment and orchestration logic for the platform.This is the main API and configuration gateway. It manages system configuration, state persistence, and acts as the central control hub connecting the EpicStaff with all other microservices.
 
 ```
 cd src/django\_app  

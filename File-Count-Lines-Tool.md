@@ -18,7 +18,7 @@ Only files inside this folder or its subfolders can be read.
 
 ## Inputs
 
-The tool requires **one thing** to run in your agentic workflows:
+The tool requires **one thing** to run in your flows:
 
 - **File path**
   - Path to an existing file

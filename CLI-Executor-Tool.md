@@ -2,7 +2,7 @@
 
 ## What this tool does
 
-This tool **runs a command in the system command line** gives back the result for your agentic workflows.
+This tool **runs a command in the system command line** gives back the result for your workflows.
 
 It shows:
 - What the command printed normally (output)

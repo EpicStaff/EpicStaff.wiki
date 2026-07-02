@@ -4,7 +4,7 @@
 
 This AI image generation tool makes images from text prompts using an AI model. 
 
-Describe what you want to see, and the text to image AI agent will generate for your agentic workflows.  
+Describe what you want to see, and the text to image AI agent will generate for your flows.  
 
 ## Inputs
 

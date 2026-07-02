@@ -1,6 +1,6 @@
 ## **Creating Agents via the Table View format** 
 
-The table view in the agentic UI platform EpicStaff lets you set up multiple agents fast. Here is what each column does. 
+The table view in the EpicStaff lets you set up multiple agents fast. Here is what each column does. 
 
 ### **Agent Role**
 

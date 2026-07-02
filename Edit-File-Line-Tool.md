@@ -19,7 +19,7 @@ Only files inside this folder or its subfolders can be edited.
 
 ## Inputs
 
-The tool requires **four things** to run in your agentic workflows: 
+The tool requires **four things** to run in your flows: 
 
 1. **File path**
    - Path to an existing file

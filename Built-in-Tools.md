@@ -1,6 +1,6 @@
 ## **Built-in Tools**
 
-Built-in tools are ready to use in the agentic UI framework. They are grouped by what they do, like Search or Text Processing. You can add them to your agents so they can do more things.
+Built-in tools are ready to use in the platform. They are grouped by what they do, like Search or Text Processing. You can add them to your agents so they can do more things.
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_1.png)
 

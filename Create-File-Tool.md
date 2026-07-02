@@ -18,7 +18,7 @@ Files can be created in this folder or **any of its subfolders**.
 
 ## Inputs
 
-The tool needs **one thing** to run in your agentic workflows:
+The tool needs **one thing** to run in your flows:
 
 - **File path**
   - Path where the file should be created

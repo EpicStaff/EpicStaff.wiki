@@ -2,7 +2,7 @@
 
 ## What this tool does
 
-This tool **runs an SQL query in a MySQL database** and gives back the results for your agentic workflows. As an AI powered DB search tool has safety checks to stop dangerous database actions, especially when you use it as a **read-only mode**.  
+This tool **runs an SQL query in a MySQL database** and gives back the results for your flows. This natural-language SQL tool has safety checks has safety checks to stop dangerous database actions, especially when you use it as a **read-only mode**.  
 
 ## Inputs
 

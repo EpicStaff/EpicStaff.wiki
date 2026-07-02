@@ -111,7 +111,7 @@ podman run -d   --name crewdb   --network backend-network   -p ${DB_PORT}:${DB_P
 
 ### Django App
 
-Launch the primary backend for the agentic UI framework.
+Launch the primary backend for EpicStaff.
 ```bash
 podman run -d   --name django_app   --network backend-network   -p 8000:8000   --env-file .env   -e DEBUG=${DEBUG:-True}   -v crew_config:/home/user/root/app/env_config   django_app ./entrypoint.sh
 ```

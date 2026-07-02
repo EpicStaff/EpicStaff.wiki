@@ -1,6 +1,6 @@
 ## Task Tools
 
-You can add specific tools to tasks. Setting tools here forces the agent to use only those tools when running that task in your agentic workflows.
+You can add specific tools to tasks. Setting tools here forces the agent to use only those tools when running that task in your agent flows.
 
 ### What is the difference?
 | Agent Tools | Task Tools |

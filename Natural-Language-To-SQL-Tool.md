@@ -2,7 +2,7 @@
 
 ## What this tool does
 
-This text to **SQL tool** lets you ask your database in **plain english**. It automatically changes your words into SQL queries that run on a live database. You just describe what you want, and the AI SQL generator figures out how to get the data for your agentic workflows. 
+This text to **SQL tool** lets you ask your database in **plain english**. It automatically changes your words into SQL queries that run on a live database. You just describe what you want, and the AI SQL generator figures out how to get the data for your flows. 
 
 ## Inputs
 
@@ -143,7 +143,7 @@ An unexpected error occurred while processing your request.
 
 Use this tool when you:
 - Don’t know SQL
-- Need quick answers from a database using AI powered querying
+- Need query the database in natural language
 - Want a conversational way to query data
 - Are working in a restricted or read-only environment
 

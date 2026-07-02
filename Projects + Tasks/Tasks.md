@@ -17,7 +17,7 @@ This is the **core prompt** for the agent. Use it to clearly describe the **task
 “Summarize the main points from the article provided.”  
 “Generate a list of blog title ideas for a post about digital detox.”
 
-* **Expected Output** – What kind of result is expected. This helps the agent know how to present the answer so you can use it later in your agentic workflows.
+* **Expected Output** – What kind of result is expected. This helps the agent know how to present the answer so you can use it later in your agent flows.
 
 This is where you **define the format or structure** of the agent’s answer.  
  It helps the agent understand how to present the result and also makes it easier for you to use that result later in the flow. You can describe the expected output in natural language, or define it in a more structured way (e.g., JSON).

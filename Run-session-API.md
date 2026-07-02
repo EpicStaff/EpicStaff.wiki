@@ -61,7 +61,7 @@ response \= requests.post(url, data\=data, files\=files)
 ```
 ## **Usage in Flow**
 
-* You can access file data in your agentic workflows using variables.files. This is a DotDict object that holds the file objects 
+* You can access file data in your flows using variables.files. This is a DotDict object that holds the file objects 
 * To access each file individually you can use variables.files.{key} where {key} is form key for this file.  
 * Each file object has 3 variables:  
   * data \- base64 encoded file data  
