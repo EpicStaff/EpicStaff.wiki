@@ -48,7 +48,7 @@ Next step - provide to agent the data that it will use when answering users' que
     For example, next JSON file: 
     ```
     {
-        "What is EpicStaff?":"EpicStaff is an open-source production-grade platform for building multi-agent AI systems with maximum flexibility and minimum friction. We bridge the gap between no-code simplicity and developer centric power, offering a unified custom AI agent workflow platform.",
+        "What is EpicStaff?":"EpicStaff is the self-hosted, source-available platform for governed automation and AI agents you own — run it on your own infrastructure with your own LLM, your data, and your audit trail. Build agent flows in code and visually; integrate via MCP and Python",
         "What EpicStaff does?":"Create intelligent agents that operate with high performance, retain memory across complex tasks and reason based on injected knowledge. Our asynchronous, low-latency AI orchestration engine built on FastAPI ensures your AI workflows are both fast and scalable.",
         "Where can I download EpicStaff?":"From it official GitHub repository: https://github.com/EpicStaff/EpicStaff"
     }
