@@ -94,7 +94,7 @@ You will be redirected to the **Run Session Page**, where you can watch your flo
 
 ## **Step 7: What happens during execution?**
 
-For each Project Node in your agentic flow, you can see exactly what happens: 
+For each Project Node in your agent flow, you can see exactly what happens: 
 
 * You’ll see nodes activate one by one, **in the defined order**  
 * For each **Project Node** (agent task):

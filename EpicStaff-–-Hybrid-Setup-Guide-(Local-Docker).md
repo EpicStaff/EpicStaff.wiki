@@ -17,7 +17,7 @@ cd EpicStaff
 * Visual Studio Build Tools  (needed to launch ‘crew’ locally for debugging)
   During installation, select: Desktop development with C++  
 * Docker Desktop  
-This must be installed and running to support the self-hosted multi-agent stack and production-grade agentic systems.
+This must be installed and running to support the self-hosted multi-agent stack and production-grade agent platforms.
 
 ## **3\. Allow PowerShell Script Execution**
 

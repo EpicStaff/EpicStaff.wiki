@@ -59,4 +59,4 @@ You must assign a model to an agent before it can run. To make agents actually u
 
 ## **Why This Is Important**
 
-The agentic systems require assigned models to function. Flows will not run, agents will not respond, and real-time chats will fail unless at least one LLM model is added, enabled and properly assigned to agents. This configuration is mandatory for production-grade agentic systems.
+The agent platforms require assigned models to function. Flows will not run, agents will not respond, and real-time chats will fail unless at least one LLM model is added, enabled and properly assigned to agents. This configuration is mandatory for production-grade agent platform.
