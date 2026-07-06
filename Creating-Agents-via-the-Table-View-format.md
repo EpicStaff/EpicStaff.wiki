@@ -54,7 +54,7 @@ This column defines the **capabilities** the LLM agent can use to perform its ta
 
 Read how to create and manage tools here: [Tools](<../wiki/About-Tools>)
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_5.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_6.png)
+[image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_6.png)
 
 At the end of each agent row, you'll find a **gear icon** ⚙️. Clicking it opens a panel with **advanced configuration options** for the selected agent. These settings allow fine-tuning of how the agent behaves during execution.
 

@@ -77,10 +77,7 @@ You can provide JSON for task’s **output model** that LLM will generate.
 To do this, you need to specify the properties of the schema, there must be a field **properties** with all objects (fields) that LLM shall return. Inside those object there should be a **description** for LLM about the field content and **type** of this field (for example **string**).  
 There may be any amount of fields, but in example there is only one. You can disable use of schema in any moment by switch in settings.
 
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_6.png)
-
 **Note**:  
 If the **last task** of the project contains the **Output Model**, then the result of the **project node** will be the same format as described in the last task.
 
 **Task Context** allows agents to generate answers based on provided context from previous tasks. To enable it, use checkboxes under the Task Context section (available from 2nd task in order).  
-![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_7.png)
