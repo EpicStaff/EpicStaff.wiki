@@ -16,14 +16,45 @@ Custom tools allow users to build their own Python-based functions and assign th
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_2.png)
 
-#### **Inputs Description:**
+## **Parameters**
+
+You can configure the JSON parameters your custom tool accepts and uses inside it **main()** function.
+Parameters can be configured within **JSON editor** or **table** modes.
+
+* Use **table mode** for quick visual set up
+* Use **JSON editor** for more precise set up
+* Modes can be switched without loss of data, all inputed information will be syncronized between modes
+
+#### **Parameters (table editor)**
+
+Table editor contains 3 tables for following input types:
+* **User Input** - parameters can NOT be set by agent. Setting default value required
+* **Agent Input** - parameters can be set by agent
+* **User Input otherwise Input by Agent** - parameters can be set by agent if no user input provided
+
+To add parameters, click **'+'** button inside table.
+Each parameter has following fields:
+
+* Name (requiered) - must be identical with name that used inside main() arguments
+* Type - type of parameter (string, number, array, object, etc.)
+* Default value - default value of parameter
+* Description - description of the parameter, usefull for agent and mixed inputs
+* Required (true/false) - flag if parameter required
+
+After creating parameter in any table, it can be drag-n-dropped in another table to switch input type.
+
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_6.png)
+
+#### **Parameters (JSON editor)**
 
 * Use JSON area to specify input parameters to the **main()** function  
-* List input parameters inside "properties" key
 * For each input, provide:
-* **Name** of parameter inside JSON must match the parameter name in your Python code.
-
-*What it is*: The **Name** is the name of a parameter that your custom Python function **(main()**) expects. It **must exactly match** the parameter name in your function signature.
+    * name
+    * type
+    * description
+    * input_type (user_input/agent_input/mixed)
+    * required (true/false)
+    * default_value
 
 *Example*: If your function is:
 ```
@@ -31,75 +62,26 @@ def main(base: float, exponent: float) \-\> dict:
 ```
 You must define two inputs with names **base** and **exponent**:
 ```
-{
-  "properties": {
-    "base": {
-    },
-    "exponent": {
-    }
-  }
-}
-```
-These must match **exactly** — case-sensitive, no typos.
-For each property you need to provide 2 fields: **type** and **description**
-* **Type**
-
-*What it is:*  Type of input data that will be used within tool's python code.
-```
-Example Types:
-{
-  "properties": {
-    "base": {
-      "type": "float"
-    },
-    "exponent": {
-      "type": "float"
-    }
-  }
-}
-```
-Why it's useful: Defining type in JSON schema allows agent to better understand which type of data should be provided as input. This will allow to avoid errors when calling the tool.
-
-* **Description**
-
-*What it is:*  A short explanation of what the input represents or how the user should fill it in.
-
-Example Descriptions:
-```
-{
-  "properties": {
-    "base": {
-      "type": "float",
-      "description": "the number to raise"
-    },
-    "exponent": {
-      "type": "float",
-      "description": "the power to raise it to"
-    }
-  }
-}
-```
-Why it's useful: Defining description in JSON schema helps the LLM agents with tools understand what data to send to each field. This will allow to avoid errors when calling the tool.
-
-* Requried inputs should be added to **"Requiered"** list, if the tool won’t work without it:
-```
-{
-  "properties": {
-    "base": {
-      "type": "float",
-      "description": "the number to raise"
-    },
-    "exponent": {
-      "type": "float",
-      "description": "the power to raise it to"
-    }
+[
+  {
+    "name": "base",
+    "type": "number",
+    "description": "base number",
+    "input_type": "mixed",
+    "required": true,
+    "default_value": 3
   },
-  "required": [
-    "base",
-    "exponent"
-  ]
-}
+  {
+    "name": "exponent",
+    "type": "number",
+    "description": "exponent number",
+    "input_type": "mixed",
+    "required": true,
+    "default_value": 4
+  }
+]
 ```
+
 #### **Libraries:**
 
 * If your code needs external libraries, enter them in the **“Enter library name…”** field  

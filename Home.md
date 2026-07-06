@@ -3,7 +3,7 @@ Here you can find all information about the **EpicStaff** from how to perform ba
 
 ## **Quick Navigation**
 - [Installation Instructions](<../wiki/Installation-Instructions>)
-- [[Quickstart Setup (OpenAI)|Quickstart-Setup-(OpenAI)]]
+- [[Quickstart Setup|Quickstart-Setup]]
 - [[About Staff|About-Staff]]
 - [[About Projects and Tasks|About-Projects-and-Tasks]]
 - [[About Tools|About-Tools]]

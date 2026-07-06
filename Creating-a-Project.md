@@ -25,8 +25,4 @@ Once clicked, a **modal window** appears with the following fields:
 
 **Max Requests Per Minute** – Throttle agent tool/API calls across the project (range: 0–50)
 
-**Search limit:** The maximum number of RAG Knowledge chunks added to the answer. The project uses this value if the agent setting is empty.(Set for project. This value will be used if agent's is **null**)
-
-**Similarity Threshold:** value to filter out collection chunks that aren't "similar enough" to a given query (Set for project. This value will be used if agent's is **null**)
-
 After filling in the form, click **“Create”** to generate the project.

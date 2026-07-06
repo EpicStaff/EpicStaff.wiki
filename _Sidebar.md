@@ -9,8 +9,8 @@
 
 ## LLMs configuration
 - [[How to set up models|How-to-set-up-models-(Required-step)]]
-- [[Quickstart Setup (OpenAI)|Quickstart-Setup-(OpenAI)]]
-- [[LLM Models tab|LLM-Models-tab]]
+- [[Quickstart Setup|Quickstart-Setup]]
+- [[Adding LLMs Manually|Adding-LLMs-Manually]]
 
 ## Staff
 - [[About Staff|About-Staff]]

@@ -23,8 +23,6 @@
 ## **In this topic:**
 [Types of tools in the system](<../wiki/Types-of-tools-in-the-system>)
 
-[Built-in Tools](<../wiki/Built-in-Tools>)
-
 [Custom Tools](<../wiki/Custom-Tools>)
 
 [MCP tools](<../wiki/MCP-tools>)

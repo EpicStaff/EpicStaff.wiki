@@ -13,7 +13,7 @@ You can pick task tools in the visual builder by following these steps:
 1. Create new task or start editing existing one
 2. Click on **Tools** cell for selected task
 3. Select tool(s) to add
-    * Can be selected built-in/custom/MCP tools
+    * Can be selected custom/MCP tools
 4. Confirm selection
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Task_Tools.png)

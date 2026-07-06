@@ -46,8 +46,6 @@ To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/H
 
 This column defines the **capabilities** the LLM agent can use to perform its tasks.
 
-• Built-in Tools — tools that are part of the system by default (e.g., wikipedia, file read).
-
 • Custom Tools — Python-based tools created by the user. These can be added to give the agent access to custom logic, APIs, or special actions.
 
 • MCP Tools — Tools located on MCP server
@@ -62,21 +60,23 @@ At the end of each agent row, you'll find a **gear icon** ⚙️. Clicking it op
 
 Here’s what you’ll find inside:
 
-### **Function Calling LLM**
+### **General Tab**
 
-Select which language model should be used specifically for **function/tool calling**.  
+From this tab you can add to your agent **Function Calling LLM**. 
 Useful if you want to separate general reasoning from function execution.
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_7.png)
 
 To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step)>)
 
-### **Knowledge Source** 
+### **RAG Tab** 
 
 Pick the data source for RAG Knowledge. It can be a web search, internal docs, or no external knowledge. 
-Read how to create a knowledge source here: [Knowledge](<../wiki/About-knowledge>)
+Read how to create and set up a knowledge source here: [Knowledge](<../wiki/About-knowledge>)
 
 ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_8.png)
+
+### **Execution Tab** 
 
 **Maximum Iterations**: Sets the maximum number of steps the agent can take to think, use tools, and generate results during one flow run.
 
@@ -86,15 +86,11 @@ Read how to create a knowledge source here: [Knowledge](<../wiki/About-knowledge
 
 **Maximum Retry Limit**: How many times the agent will retry if something fails.
 
+### **Advanced Tab** 
+
 **Cache**: Caches the agent’s responses to avoid repeating expensive operations.
 
 **Respect Context Window**: Forces the agent to stay within the context limit of its model (prevents overly long responses or memory overflows).
-
-**Memory:** enables the agent to store all information it gathers or generates during a single flow run. This memory is accessible to the user after execution and can be reviewed or deleted as needed.
-
-**Search limit:** Limit of knowledge collection chunks that are appended to answer.
-
-**Similarity Threshold:** value to filter out collection chunks that aren't "similar enough" to a given query.
 
 ---
 
@@ -107,3 +103,10 @@ When working in the Table View, you can **right-click** on any row to access qui
 
 * **Delete Row**  
   Removes the selected agent from the table.
+
+---
+
+## **Copy Agent**
+
+You can create copy of your agent with identical configuration by clicking **copy** button in right side of agents table.
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_9.png)
