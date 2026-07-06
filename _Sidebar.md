@@ -28,7 +28,6 @@
 ## Tools
 - [[About Tools|About-Tools]]
 - [[Types of tools in the system|Types-of-tools-in-the-system]]
-- [[Built-in Tools|Built-in-Tools]]
 - [[Custom Tools|Custom-Tools]]
 - [[MCP tools|MCP-tools]]
 - [[Python Tool Configs|Python-Tool-Configs]]
