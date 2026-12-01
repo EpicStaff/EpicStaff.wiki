@@ -1,0 +1,33 @@
+<!-- page-type: how-to -->
+<!-- covers: frontend/src/app/features/files/components/add-to-flow-dialog/, frontend/src/app/features/files/components/select-storage-files-dialog/, frontend/src/app/features/files/components/storage-details-dialog/, frontend/src/app/visual-programming/components/flow-files-button/, src/django_app/tables/services/base_node_payload_service.py -->
+# How to add files to a flow
+
+A flow can use only the files and folders that you add to it. An agent in the flow also needs a surface that gives access to them. See [Surfaces](Surfaces).
+
+## Before you start
+
+- Upload the files to Storage. See [How to upload files to Storage](How-to-Upload-Files-to-Storage).
+- Your role must allow you to edit flows and to view files.
+
+## Add files in the flow editor
+
+1. Open the flow in the flow editor.
+2. Click **Add files**.
+3. Select the check box of each file or folder for the flow.
+4. Click the save icon at the top of the dialog. Its tooltip is **Save changes**.
+
+Result: EpicStaff shows "Files updated successfully". The flow has these files.
+
+## Add a file or a folder in Storage
+
+1. In the sidebar, click **Storage**.
+2. On the **Files** tab, open the menu of the file or the folder.
+3. Click **Add to flow**.
+4. In **Flow**, select the flows.
+5. Click **Add**.
+
+Result: the selected flows have the file or the folder.
+
+> Note: When you add a folder, the flow has all files in it, also the files that you add to the folder later.
+
+> Note: **View details** of a file shows the flows that use it, under **USED IN FLOWS**. To take the file out of a flow, click **Remove from flow** there.

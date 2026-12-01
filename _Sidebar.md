@@ -1,123 +1,84 @@
-## Home
-- [[Home|Home]]
+## Setup
 
-## Installation Instructions
-- [[EpicStaff – Hybrid Setup Guide (Local+Docker)|EpicStaff-–-Hybrid-Setup-Guide-(Local+Docker)]]
-- [[Installation Instructions|Installation-Instructions]]
-- [[MacOS Launch Instructions (Manual)|MacOS-Launch-Instructions-(Manual)]]
-- [[Podman Instructions (Manual)|podman-setup]]
+- [How to install EpicStaff](How-to-Install-EpicStaff)
+- [How to upgrade EpicStaff](How-to-Upgrade-EpicStaff)
+- [How to set up your first AI model](How-to-Set-Up-Your-First-AI-Model)
 
-## LLMs configuration
-- [[How to set up models|How-to-set-up-models-(Required-step)]]
-- [[Quickstart Setup|Quickstart-Setup]]
-- [[Adding LLMs Manually|Adding-LLMs-Manually]]
+## Administration
 
-## Staff
-- [[About Staff|About-Staff]]
-- [[Creating Agents via the Table View format|Creating-Agents-via-the-Table-View-format]]
-- [[Creating an Agent via the 'Create Agent' Modal|Creating-an-Agent-via-the-Create-Agent-Modal]]
+- [Administration](Administration)
+- [Roles and permissions](Roles-and-Permissions)
+- [How to add a member](How-to-Add-a-Member)
+- [How to create a custom role](How-to-Create-a-Custom-Role)
+- [How to create an API key](How-to-Create-an-API-Key)
 
-## Projects + Tasks
-- [[About Projects and Tasks|About-Projects-and-Tasks]]
-- [[Creating a Project|Creating-a-Project]]
-- [[Project Main Page|Project-Main-Page]]
-- [[Settings|Settings]]
-- [[Tasks|Tasks]]
-- [[Task Tools|Task-Tools]]
+## AI models
+
+- [AI models](AI-Models)
+- [How to save a provider key as a secret](How-to-Save-a-Provider-Key-as-a-Secret)
+- [How to create a model configuration](How-to-Create-a-Model-Configuration)
+
+## Agents
+
+- [Agents](Agents)
+- [Surfaces](Surfaces)
+- [Agent Chats](Agent-Chats)
+- [How to create an agent](How-to-Create-an-Agent)
+- [How to give an agent access with a surface](How-to-Give-an-Agent-Access-with-a-Surface)
+- [How to talk to an agent in Agent Chats](How-to-Talk-to-an-Agent-in-Agent-Chats)
 
 ## Tools
-- [[About Tools|About-Tools]]
-- [[Types of tools in the system|Types-of-tools-in-the-system]]
-- [[Custom Tools|Custom-Tools]]
-- [[MCP tools|MCP-tools]]
-- [[Python Tool Configs|Python-Tool-Configs]]
 
-## Built-in Tools
-- [[Append File Tool|Append-File-Tool]]
-- [[CLI Executor Tool|CLI-Executor-Tool]]
-- [[Create File Tool|Create-File-Tool]]
-- [[Edit File Line Tool|Edit-File-Line-Tool]]
-- [[File Count Lines Tool|File-Count-Lines-Tool]]
-- [[Line Read File Tool|Line-Read-File-Tool]]
-- [[MySQL Search Tool|MySQL-Search-Tool]]
-- [[Natural Language To SQL Tool|Natural-Language-To-SQL-Tool]]
-- [[Picture Tool|Picture-Tool]]
-- [[PostgreSQL Search Tool|PostgreSQL-Search-Tool]]
+- [Tools](Tools)
+- [Virtual environments](Virtual-Environments)
+- [How to create a custom tool](How-to-Create-a-Custom-Tool)
+- [How to create an MCP tool](How-to-Create-an-MCP-Tool)
+- [How to use Storage and secrets in Python code](How-to-Use-Storage-and-Secrets-in-Python-Code)
+- [How to create a virtual environment](How-to-Create-a-Virtual-Environment)
+- [How to upload a custom library](How-to-Upload-a-Custom-Library)
 
-## Flow + Run flow
-- [[About Flows|About-Flows]]
-- [[Running Flow|Running-Flow]]
-- [[Execution Statuses|Execution-Statuses]]
+## Flows
 
-## Run session API
-- [[Run session API|Run-session-API]]
+- [Flows](Flows)
+- [Domain](Domain)
+- [Nodes](Nodes)
+- [How to create a flow](How-to-Create-a-Flow)
+- [How to run a flow](How-to-Run-a-Flow)
+- [How to start a flow with a webhook trigger](How-to-Start-a-Flow-with-a-Webhook-Trigger)
+- [How to start a flow on a schedule](How-to-Start-a-Flow-on-a-Schedule)
 
-## Nodes
-- [[About Nodes|About-Nodes]]
-- [[Start Node|Start-Node]]
-- [[Python Node|Python-Node]]
-- [[Conditional Edge Node|Conditional-Edge-Node]]
-- [[Decision Table Node|Decision-Table-Node]]
-- [[Project Node|Project-Node]]
-- [[File Extractor Node|File-Extractor-Node]]
-- [[Audio-to-Text Node|Audio-to-Text-Node]]
-- [[Webhook Developer Guide|Webhook_Developer_Guide]]
-- [[Webhook User Guide|Webhook_User_Guide]]
-- [[Telegram Node Developer Guide|Telegram_Node_Developer_Guide]]
-- [[Telegram Node User Guide|Telegram_Node_User_Guide]]
-- [[Subflow Node|Subflow-Node]]
-- [[Web Scraper Node|Web-Scraper-Node]]
-- [[End Node|End-Node]]
-- [[Group|Group]]
+## Storage
 
-## Variables
-- [[About Variables|About-Variables]]
-- [[Domain|Domain]]
-- [[Input Map|Input-Map]]
-- [[Output Variable Path|Output-Variable-Path]]
-- [[Passing variables between nodes|Passing-variables-between-nodes]]
-- [[Using variables in projects|Using-variables-in-projects]]
-- [[Variables in python code (main)|Variables-in-python-code-(main)]]
-- [[File variables|File-variables]]
-- [[Organization-variables|organization-variables]]
-- [[Missing Variables|Missing-Variables]]
+- [Storage](Storage)
+- [Knowledge collections](Knowledge-Collections)
+- [Key-value tables](Key-Value-Tables)
+- [How to upload files to Storage](How-to-Upload-Files-to-Storage)
+- [How to add files to a flow](How-to-Add-Files-to-a-Flow)
+- [How to create a knowledge collection](How-to-Create-a-Knowledge-Collection)
+- [How to create a key-value table](How-to-Create-a-Key-Value-Table)
 
-## Human Input
-- [[About Human Input|About-Human-Input]]
-- [[How to enable Human Input|How-to-enable-Human-Input]]
-- [[What happens during execution|What-happens-during-execution]]
+## Import and export
 
-## Knowledge
-- [[About knowledge|About-knowledge]]
-- [[Create a Knowledge Collection|Create-a-Knowledge-Collection]]
-- [[Chunking strategy|Chunking-strategy]]
-- [[Managing files in collection|Managing-files-in-collection]]
-- [[Assigning a knowledge source to an agent|Assigning-a-knowledge-source-to-an-agent]]
-- [[Knowledge Query|Knowledge-Query]]
-- [[Chunk Extraction message|Chunk-Extraction-message]]
+- [Import and export](Import-and-Export)
+- [How to export and import a flow](How-to-Export-and-Import-a-Flow)
 
-## Memory
-- [[About Memory|About-Memory]]
-- [[How to enable project memory|How-to-enable-project-memory]]
-- [[How to view memory during a flow run|How-to-view-memory-during-a-flow-run]]
-- [[Types of memory|Types-of-memory]]
+## Audit
 
-## Realtime chat
-- [[About Realtime chat|About-Realtime-chat]]
-- [[Requirements to Enable Voice Chat|Requirements-to-Enable-Voice-Chat]]
-- [[Additional Realtime Settings|Additional-Realtime-Settings]]
-- [[How to Start Talking to Your Agent|How-to-Start-Talking-to-Your-Agent]]
+- [Audit](Audit)
+- [How to export audit events](How-to-Export-Audit-Events)
 
-## Import-Export
-- [[About Import-Export|About-Import-Export]]
-- [[Importing/Exporting flows|Importing-Exporting-flows]]
-- [[Importing/Exporting database volume|Importing-Exporting-database-volume]]
+## Conversations
 
-## GUIDES
-### Cookbook For Flow Creation
-- [[Part1 - Instruction for install on linux|Part1---Instruction-for-install-on-linux]]
-- [[Part2 - Instruction for update on linux|Part2---Instruction-for-update-on-linux]]
-- [[Part3 - Instruction for import-export on linux|Part3---Instruction-for-import-export-on-linux]]
-- [[Part4 - Create simple flow|Part4---Create-simple-flow]]
-- [[Part5 - Expanding the functionality of the Flow|Part5---Expanding-the-functionality-of-the-Flow]]
-- [[Part6 - Setup realtime agent with additional agent|Part6---Setup-realtime-agent-with-additional-agent]]
+- [Conversations](Conversations)
+- [How to create a desk](How-to-Create-a-Desk)
+- [How to answer a visitor in Conversations](How-to-Answer-a-Visitor-in-Conversations)
+
+## Plugins
+
+- [Plugins](Plugins)
+- [How to install a plugin](How-to-Install-a-Plugin)
+
+## Recycle Bin
+
+- [Recycle Bin](Recycle-Bin)
+- [How to restore a deleted item](How-to-Restore-a-Deleted-Item)
