@@ -1,8 +1,8 @@
 <!-- page-type: setup -->
-<!-- covers: README.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py -->
+<!-- covers: .github/release-bundle/INSTALL.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py -->
 # How to upgrade EpicStaff
 
-This page shows how to move EpicStaff to a newer release. After the upgrade, EpicStaff runs the published images of that release. The steps are different for an installation on your own computer and an installation on a server. For the two installations, see [How to install EpicStaff](How-to-Install-EpicStaff).
+This page shows how to move EpicStaff to a newer release. After the upgrade, EpicStaff runs the published images of that release. The steps are different for an installation on your own computer, on a server from the source, and on a server from the release bundle. For the two installations, see [How to install EpicStaff](How-to-Install-EpicStaff).
 
 ## Before you start
 
@@ -49,7 +49,7 @@ Result: EpicStaff starts with the new release. It updates the database when it s
 
 > Note: If you keep `IMAGE_TAG=latest`, `docker compose pull` replaces your own images with the newest published images. These can be from a different release.
 
-## Upgrade EpicStaff on a server
+## Upgrade EpicStaff on a server from the source
 
 On a server, EpicStaff already runs the published images of a release. `IMAGE_TAG` in `src/.env` names that release.
 
@@ -63,7 +63,7 @@ On a server, EpicStaff already runs the published images of a release. `IMAGE_TA
    ```
 
 5. In the setup tool, choose `Add missing settings`. The tool makes the passwords and keys that the new settings need.
-6. If you use the signed images of a release, verify the `docker-compose.yaml` of the new release and copy it to `src/docker-compose.yaml`.
+6. If you use the signed images of a release, [verify](How-to-Verify-a-Release) the `docker-compose.yaml` of the new release. Then copy it to `src/docker-compose.yaml`.
 7. Download the images of the release and start EpicStaff again:
 
    ```bash
@@ -78,4 +78,37 @@ Result: EpicStaff starts with the new release. It updates the database when it s
 
 > Note: If a setting is missing from `src/.env`, `docker compose` shows the name of the setting and does not start.
 
-For the signed images, see [How to verify a release](https://github.com/EpicStaff/EpicStaff#how-to-verify-a-release) in the README of the repository.
+## Upgrade EpicStaff on a server from the release bundle
+
+Each release bundle unpacks into its own folder, `epicstaff-vX.Y.Z`. Copy your settings and certificates from the old folder to the new folder. If the setup tool does not find your `src/.env`, it makes new passwords, and the databases do not accept them.
+
+1. Make a backup of `src/.env` in the folder of the old release.
+2. Download the new release bundle and [verify it](How-to-Verify-a-Release).
+3. Unpack the new bundle next to the folder of the old release.
+4. Copy the settings file and the certificates to the new folder. Replace the tags with the old and the new release:
+
+   ```bash
+   cp epicstaff-<old-tag>/src/.env epicstaff-<new-tag>/src/.env
+   cp -r epicstaff-<old-tag>/src/nginx/certs/. epicstaff-<new-tag>/src/nginx/certs/
+   ```
+
+5. Go to the new folder:
+
+   ```bash
+   cd epicstaff-<new-tag>
+   ```
+
+6. Run the setup tool with production settings, as in step 4 above.
+7. In the setup tool, choose `Add missing settings`.
+8. Start EpicStaff from the new folder:
+
+   ```bash
+   cd src
+   docker compose up -d
+   ```
+
+Result: EpicStaff starts with the new release. It updates the database when it starts.
+
+> Note: Always start EpicStaff from a folder with the name `src`. Docker Compose uses the name of the folder to find some volumes of EpicStaff. With a different name, EpicStaff does not find their data.
+
+> Note: On Windows, the copy commands are in `INSTALL.md` in the release bundle.

@@ -2,6 +2,8 @@
 
 - [How to install EpicStaff](How-to-Install-EpicStaff)
 - [How to upgrade EpicStaff](How-to-Upgrade-EpicStaff)
+- [How to verify a release](How-to-Verify-a-Release)
+- [How to change resource limits](How-to-Change-Resource-Limits)
 - [How to set up your first AI model](How-to-Set-Up-Your-First-AI-Model)
 
 ## Administration
