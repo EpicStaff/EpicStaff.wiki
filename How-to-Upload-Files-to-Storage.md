@@ -1,12 +1,14 @@
 <!-- page-type: how-to -->
-<!-- covers: frontend/src/app/features/files/components/create-folder-dialog/, frontend/src/app/features/files/services/storage-upload.service.ts, frontend/src/app/features/files/utils/upload-limits.utils.ts, src/django_app/tables/validators/file_upload_validator.py -->
-# How to upload files to Storage
+<!-- covers: frontend/src/app/features/files/components/create-folder-dialog/, frontend/src/app/features/files/services/storage-upload.service.ts, frontend/src/app/features/files/utils/upload-limits.utils.ts, frontend/src/app/features/files/utils/upload-error.utils.ts, src/django_app/tables/validators/file_upload_validator.py, src/django_app/tables/services/storage_service/archive_unpacking/inspection.py -->
+This page shows how to upload files from your computer to Storage, and how to create an empty folder.
 
-## Before you start
+## Upload files
+
+### Before you start
 
 - Your role must have the **Create** permission for **Storage (Files)**.
 
-## Steps
+### Steps
 
 1. In the sidebar, click **Storage**.
 2. Click the **Files** tab.
@@ -24,7 +26,11 @@ Result: the files are on the **Files** tab. EpicStaff unpacks each compressed fi
 
 > Note: EpicStaff does not accept program files and scripts, RAR and 7Z files, or compressed files with a password. **View all** in the dialog shows the full list.
 
+> Note: A ZIP file must use the standard Deflate compression, or no compression. A ZIP file with bzip2 or LZMA compression shows **Rejected**.
+
 ## Create an empty folder
+
+### Steps
 
 1. On the **Files** tab, click the plus icon (+) next to **Folders**. Its tooltip is **Create folder**.
 2. In **Organize into folder**, enter the name of the folder.

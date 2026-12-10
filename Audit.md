@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/audit/, frontend/src/app/features/role-base-access/components/create-organization-dialog/, frontend/src/app/features/role-base-access/utils/retention-options.util.ts, src/django_app/user_audit/, src/django_app/tables/views/audit_token_views.py, src/auditor/app/, scripts/envtool.py -->
-# Audit
-
 Audit is the page that shows what happened in an organization. It has two tabs: **Sessions** shows what the flows did, and **User Actions** shows what the members changed.
 
 ## Why you need it
@@ -10,7 +8,7 @@ Organizations must often prove who did what and when. For example, an inspector 
 
 ## Before it is available
 
-The session audit trail and the user audit trail are optional features. Your administrator turns them on with the setup tool of EpicStaff. See [How to install EpicStaff](How-to-Install-EpicStaff). You see a tab only if the feature is on and your role has the **View** permission for it: **Flow Session Audit** for **Sessions**, **User Actions Audit** for **User Actions**.
+The session audit trail and the user audit trail are optional features. Your administrator turns them on with the setup tool of EpicStaff. See [How to install EpicStaff](How-to-Install-EpicStaff). You see a tab only if the feature is on and your role has the **View** permission for it. The **Sessions** tab needs **Flow Session Audit**. The **User Actions** tab needs **User Actions Audit**.
 
 ## Session audit
 
@@ -41,7 +39,7 @@ When you make a retention shorter, EpicStaff deletes the older data in the next 
 ## How it works with other parts
 
 - [Roles and permissions](Roles-and-Permissions): **View** opens a tab. **Export** allows the export of its rows.
-- [Sessions](How-to-Run-a-Flow) of flows are the source of the session audit.
+- [Sessions](Sessions) of flows are the source of the session audit.
 
 ## Step-by-step instructions
 

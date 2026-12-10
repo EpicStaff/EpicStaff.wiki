@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
-<!-- covers: frontend/src/app/visual-programming/components/domain-dialog/, frontend/src/app/visual-programming/components/input-map/, frontend/src/app/visual-programming/core/constants/default-node-data.ts, frontend/src/app/visual-programming/services/persistent-variables.validator.ts, src/crew/services/graph/nodes/end_node.py -->
-# Domain
-
+<!-- covers: frontend/src/app/visual-programming/components/domain-dialog/, frontend/src/app/visual-programming/components/input-map/, frontend/src/app/visual-programming/core/constants/default-node-data.ts, frontend/src/app/visual-programming/services/persistent-variables.validator.ts, src/crew/services/graph/nodes/end_node.py, src/crew/utils/map_variables.py, src/crew/utils/set_output_variables.py, frontend/src/app/pages/running-graph/components/graph-messages/components/finish-message/ -->
 The domain is the set of variables that the nodes of a flow read and write. All data of a flow moves through the domain.
 
 ## Why you need it
@@ -30,8 +28,19 @@ You edit the domain in the **Domain Variables** dialog. To open it, click **Doma
 
 ## How nodes read and write the domain
 
-- The **Input List** of a node says which variables the node reads. In each row, **Arguments** is the name that the node uses, and **Variables** is the path of the variable in the domain, for example `variables.request_id`.
+```mermaid
+flowchart LR
+    S["Start node"] -->|first values| D[("Domain")]
+    D -->|"Input List"| N["Node"]
+    N -->|"Output Variable Path"| D
+```
+
+- The **Input List** of a node says which variables the node reads. To add a row, click **Add input**. In each row, **Arguments** is the name that the node uses, and **Variables** is the path of the variable in the domain, for example `variables.request_id`.
 - The **Output Variable Path** of a node is the place in the domain where the node writes its result, for example `variables.summary`. If you leave it empty, the node does not store its result.
+
+A path in **Variables** can have a value for the case that the variable is not in the domain. Write it after `|`, for example `variables.priority|normal`. `null`, `true`, `false` and whole numbers become these values. Other text stays text.
+
+The **Output Variable Path** can be only `variables`. Then, if the result is a set of names and values, the node adds them to the domain. If a part of a path is not in the domain, the node adds it.
 
 Some nodes work in a different way. For example, the **Key-Value** node reads and writes one path for each key. See [Nodes](Nodes).
 
@@ -46,12 +55,15 @@ Each path in these lists must also be in `variables`.
 
 ## The result of a session
 
-The **End** node has an **Output Map**. It selects the variables of the domain that are the result of the session. When the session ends, its messages show **Variables** and **Final Output**.
+The **End** node has an **Output Map**. It selects the variables of the domain that are the result of the session.
+
+In the messages of the session, each node that finished has a card. On the card, **Variables** shows the whole domain after that node, and **Final Output** shows the result of that node. On the card of the **End** node, **Final Output** shows the result of the **Output Map**. For more information, see [Sessions](Sessions#the-session-page).
 
 ## How it works with other parts
 
 - [Nodes](Nodes) read and write the domain.
 - [Flows](Flows) start with the domain of the **Start** node.
+- [Sessions](Sessions) keep the values of the domain after each node.
 
 ## Step-by-step instructions
 

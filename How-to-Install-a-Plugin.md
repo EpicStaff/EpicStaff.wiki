@@ -1,6 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/plugins/pages/plugins-admin-page/, frontend/src/app/features/plugins/components/plugin-upload-dialog/, frontend/src/app/features/plugins/components/plugin-review-panel/, frontend/src/app/features/plugins/components/plugin-grant-dialog/ -->
-# How to install a plugin
+This page shows how a superadmin installs a plugin and gives it to an organization.
 
 ## Before you start
 
@@ -16,7 +16,7 @@
 4. Drag the package into the dialog, or click the area and select the package.
 5. Click **Upload**.
 6. In **Review plugin package**, read each section, for example **Access to EpicStaff** and **Outbound hosts**.
-7. If the package is **Untrusted** and you accept the risk, select **I understand the risk and want to install this untrusted package.**
+7. If you accept an **Untrusted** package, select **I understand the risk and want to install this untrusted package.**
 8. Approve the package.
 9. Open the plugin.
 10. Click the **Organizations** tab.

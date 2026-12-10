@@ -1,8 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/virtual-environments/components/custom-library-dialog/, frontend/src/app/features/virtual-environments/utils/staged-wheel.ts, frontend/src/app/features/virtual-environments/models/custom-library.model.ts -->
-# How to upload a custom library
-
-A custom library is a Python package that your organization uploads itself.
+This page shows how to upload a Python package of your organization as a custom library, so that virtual environments can use it.
 
 ## Before you start
 

@@ -1,8 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/audit/audit-sessions-browser.component.ts, frontend/src/app/features/audit/audit-user-actions-browser.component.ts, frontend/src/app/features/audit/services/audit-api.service.ts, src/auditor/app/controllers/export_routes.py -->
-# How to export audit events
-
-You can save the rows of the **Audit** page as a file, for example to give an inspector the sessions of one flow in one month.
+This page shows how to save the rows of the **Audit** page as a file. For example, you give an inspector the sessions of one flow in one month.
 
 ## Before you start
 

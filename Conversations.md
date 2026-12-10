@@ -1,12 +1,10 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/chat/, src/chat/, scripts/envtool.py -->
-# Conversations
-
-Conversations puts a flow on a website as a website chat. A bot answers the visitors of the website, and a member of your organization can take over when a visitor needs a person.
+Conversations puts a flow on a website as a website chat. A bot answers the visitors of the website. When a visitor needs a person, an operator from your organization can take over.
 
 ## Why you need it
 
-Many questions come again and again. For example, the employees of a site ask the service desk about the status of a request or how to order equipment. A bot answers these questions at any time. When the bot cannot help, a person takes over the website chat on the same page.
+Many questions come again and again. For example, the employees of a site ask the service desk about the status of a request or how to order equipment. A bot answers these questions at any time. When the bot cannot help, an operator takes over the website chat on the same page.
 
 ## Before it is available
 
@@ -20,7 +18,7 @@ A desk is one setup inside Conversations. For example, one desk for the service 
 - The websites that can show the website chat, in **Allowed origins**.
 - A **Style**: **Support** closes each website chat when it is resolved or quiet. **Ongoing** keeps one long website chat for each visitor.
 - Limits, for example **Messages per minute** and **Daily tokens per desk**.
-- Rules for when a person takes over and for when nobody answers.
+- Rules for when an operator takes over and for when nobody answers.
 
 A desk is **Live** when visitors can use the website chat, or **Paused** when the website chat does not answer. **Copy install snippet** copies the code that your website team puts on the website.
 
@@ -30,10 +28,10 @@ Each desk has bot chats and human chats.
 
 - In a bot chat, the bot answers the visitor.
 - When the visitor needs a person, the website chat goes to **Waiting for a person**.
-- A member clicks **Take over** and answers. Now it is a human chat.
-- The member can give the website chat back to the bot, resolve it or close it.
+- An operator clicks **Take over** and answers. Now it is a human chat.
+- The operator can give the website chat back to the bot, resolve it or close it.
 
-The **Inbox** of the **Conversations** page shows the website chats in the sections **Waiting for a person**, **In progress**, **Bot** and **Closed**. The sidebar shows how many visitors wait for a person.
+The **Inbox** tab of the **Conversations** page shows the website chats in the sections **Waiting for a person**, **In progress**, **Bot** and **Closed**. The sidebar shows how many visitors wait for a person.
 
 ## Testing a bot
 
@@ -46,7 +44,7 @@ The **Retention** of the organization sets how long EpicStaff keeps a website ch
 ## How it works with other parts
 
 - [Flows](Flows) are the bots of the desks.
-- Conversations is different from [Agent Chats](Agent-Chats). In Agent Chats, a member talks with an agent by voice.
+- Conversations is different from [Agent Chats](Agent-Chats). In Agent Chats, a member talks with an agent by voice or types messages to it.
 - [Roles and permissions](Roles-and-Permissions): the **Conversations** permission row decides who can see the website chats (**View**), answer them (**Use**) and create or change desks (**Create**, **Edit**, **Delete**).
 
 ## Step-by-step instructions

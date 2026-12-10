@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/virtual-environments/, src/django_app/rbac/access/catalog.py -->
-# Virtual environments
-
 A virtual environment is a set of Python libraries that your code can use. The Python nodes of a flow and your custom tools can run inside one.
 
 ## Why you need them
@@ -25,7 +23,7 @@ You upload a wheel file (`.whl`) or a compressed source package (`.tar.gz`, `.tg
 
 ## How it works with other parts
 
-- A [custom tool](How-to-Create-a-Custom-Tool) and the Python node select a virtual environment in **Virtual environment**.
+- A [custom tool](How-to-Create-a-Custom-Tool) and the [Python node](How-to-Write-a-Python-Node#set-the-time-limit-and-the-libraries) select a virtual environment in **Virtual environment**.
 - Without a virtual environment, the code runs in the default environment of EpicStaff.
 
 ## Step-by-step instructions

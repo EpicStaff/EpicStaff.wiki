@@ -1,6 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/chat/components/chat-thread-composer/, frontend/src/app/features/chat/utils/conversation-actions.util.ts, frontend/src/app/features/chat/services/chat-conversation-actions.service.ts -->
-# How to answer a visitor in Conversations
+This page shows how an operator takes over a website chat from the bot and answers the visitor.
 
 ## Before you start
 

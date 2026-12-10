@@ -1,7 +1,5 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/chat/components/chat-bindings-dialog/, frontend/src/app/features/chat/pages/, src/chat/application/orchestrators/bindings.py -->
-# How to create a desk
-
 A desk puts a flow on a website as a website chat. For example, a desk for the questions of employees to the service desk.
 
 ## Before you start
@@ -20,7 +18,7 @@ A desk puts a flow on a website as a website chat. For example, a desk for the q
 6. In **Style**, select **Support** or **Ongoing**.
 7. Click **+ Add origin**.
 8. Enter the address of the website that shows the website chat, for example `https://intranet.example.org`.
-9. If a person must be able to take over, open the **Handoff** tab.
+9. If an operator must be able to take over, open the **Handoff** tab.
 10. Turn on **Human handoff enabled**.
 11. Click **Save**.
 12. Click **Copy install snippet**.
@@ -28,7 +26,9 @@ A desk puts a flow on a website as a website chat. For example, a desk for the q
 
 Result: the desk is in the list of **Desks**. When the code is on the website, visitors can talk with the bot in the website chat.
 
-> Note: If the flow does not meet these conditions, EpicStaff saves the desk but pauses it, and it shows a message.
+> Note: If the flow does not meet the conditions under "Before you start", EpicStaff saves the desk but pauses it. It shows a message.
+
+> Note: If **Displayed bot name** is empty, visitors see the name of the desk. If that name cannot be a bot name, EpicStaff asks you to enter a bot name.
 
 > Note: The **Limits** tab sets how many messages and tokens a website chat can use. The **Inactivity** tab sets what happens when nobody answers a waiting visitor.
 

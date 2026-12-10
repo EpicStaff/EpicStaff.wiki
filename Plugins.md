@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/plugins/, frontend/src/app/features/configure-models/pages/settings-page/settings-page.component.ts, src/django_app/plugins/, scripts/envtool.py -->
-# Plugins
-
 A plugin is an addition to EpicStaff that a superadmin installs, with its own pages or its own backend. For example, a plugin can add a page for a task that your organization needs and that EpicStaff does not have.
 
 ## Why you need them
@@ -25,6 +23,8 @@ A plugin comes as a `.esplugin` file. Before EpicStaff installs it, a superadmin
 - **Permissions for people**: the permissions that the plugin adds to the roles.
 - **Outbound hosts**: the internet addresses that the backend of the plugin can reach. All other addresses are refused.
 - **Signature**: if the package is not signed by a key that your installation trusts, it is **Untrusted**. Then the superadmin must confirm the risk before the install.
+
+If the plugin can create or edit flows, tools, virtual environments or custom libraries, the review shows a warning. Through these items, the plugin can run code of its choice in EpicStaff. The outbound hosts do not apply to that code.
 
 ## Plugin activity
 

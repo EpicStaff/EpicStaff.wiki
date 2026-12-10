@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
-<!-- covers: frontend/src/app/features/transfer-jobs/, frontend/src/app/shared/services/export-options-dialog/, frontend/src/app/features/flows/components/import-result-dialog/, frontend/src/app/features/flows/services/import-flow-settings.service.ts, src/django_app/tables/import_export/, src/django_app/tables/services/transfer_jobs/ -->
-# Import and export
-
+<!-- covers: frontend/src/app/features/transfer-jobs/, frontend/src/app/shared/services/export-options-dialog/, frontend/src/app/features/flows/components/import-result-dialog/, frontend/src/app/features/flows/components/import-review-dialog/, frontend/src/app/features/flows/services/import-flow-settings.service.ts, src/django_app/tables/import_export/, src/django_app/tables/services/transfer_jobs/ -->
 Export makes a file from your flows, agents, tools or knowledge collections. Import creates them from such a file in an organization. With export and import, you move work between organizations or between installations of EpicStaff.
 
 ## Why you need it
@@ -31,7 +29,13 @@ An export also contains the items that the exported item uses. For example, a fl
 
 EpicStaff creates the main item of the file each time. For the items that it uses, EpicStaff looks in the organization first. If the same item is already there, EpicStaff uses it again. The result shows the numbers of **Created** and **Reused** items.
 
-If the file contains code, for example a custom tool or a **Python Node**, EpicStaff shows **Review Import** first. After the import, this code runs in your organization, so read it before you import.
+Before some imports, EpicStaff shows **Review Import**. It opens when the file contains one of these items:
+
+- Code, for example a custom tool, a **Python Node** or the expressions of a **Classification Decision Table**.
+- A model configuration with its own address, for example a **Base URL**.
+- A model configuration that uses secrets.
+
+After the import, the code runs in your organization, and the model configurations send requests to their addresses. Read the code and check each address before you import. A model configuration shows its address or the tag **Uses secrets**. Open it to see the **Model**, the address and the names of the secrets.
 
 After an import, each **Schedule Trigger** is off. Turn it on again when the flow is ready.
 
@@ -43,7 +47,9 @@ When an export is ready, your browser downloads the file. You can also download 
 
 ## Files from other releases
 
-EpicStaff imports files from earlier releases. It does not import a file from a newer release than your installation.
+Each export file has an export file version. EpicStaff imports files of its own export file version and of earlier versions. It does not import a file with a newer version. For example, a release that supports version 6 refuses a file of version 7 with "File version 7 is newer than supported 6".
+
+To see the export file version of your installation, open **Help** in the sidebar and click **About EpicStaff**. The version is in **Import/export format**.
 
 ## How it works with other parts
 

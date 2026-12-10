@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/agent-definitions/pages/agent-definitions-page/components/agent-detail/agent-surfaces-panel/, frontend/src/app/features/agent-definitions/models/surface-category.model.ts, frontend/src/app/visual-programming/components/node-panels/shared/local-surface-dialog/, src/django_app/agents/models/surface_models.py, src/django_app/tables/services/base_node_payload_service.py -->
-# Surfaces
-
 A surface is a named set of tools, knowledge collections, files and instructions that an agent can use. An agent gets access to these things only through its surfaces.
 
 ## Why you need them
@@ -31,15 +29,36 @@ On an agent, each surface applies in one place:
 
 > Note: In **Realtime (Voice)**, the agent cannot use MCP tools. It uses only the first knowledge collection of the surface.
 
+## Tool connections
+
+A tool connection is one use of a [custom tool](Tools) on a surface, with its own name, description and settings. Each custom tool that a surface allows has at least one tool connection.
+
+On the **Tools** part of a surface, the column with the tooltip **Connections** shows how many tool connections each custom tool has. Click the name of the tool to see its tool connections. Open a tool connection to change these fields:
+
+- **Name**: the name that the agent sees. If it is empty, the agent sees the name of the tool.
+- **Description**: what the agent reads about the tool connection. If it is empty, the agent reads the description of the tool.
+- The settings of the tool. The key icon next to a setting, **Use a secret**, takes the value from a [secret](Secrets).
+
+**Add connection** connects the same tool once more, with its own name and settings. For example, one custom tool can read two maintenance systems, each with its own address. EpicStaff gives the tool connections of one tool numbered names.
+
+If a required setting is empty, the tool connection shows a warning icon with the tooltip **Required settings are missing**. EpicStaff does not save the tools of the surface until you fill in the setting. It shows "Fill in the required tool settings first."
+
+When you change other parts of the surface, the tool connections and their settings stay. For more information about the settings of a tool, see [How to create a custom tool](How-to-Create-a-Custom-Tool#parameters).
+
 ## Files in flows
 
-A surface alone does not give access to a file in a flow. In a flow, the agent can use a file or a folder from a surface only when the flow has the same file or folder, or a folder that contains it.
+A surface alone does not give access to a file in a flow. In a flow, the agent can use a file or a folder from a surface only when the flow also has it. A folder of the flow that contains it is also enough.
 
-For example, a surface gives access to the folder "Inspection reports". If the flow has this folder, the agent can use it. If the flow has only one file from this folder, the agent cannot use the folder or the file through this surface. Then add the whole folder to the flow, or give the surface access to that one file.
+| The surface has | The flow has | Can the agent use it? |
+|---|---|---|
+| A folder | The same folder | Yes |
+| A folder | Only one file from this folder | No, neither the folder nor the file |
+| A file | The folder that contains the file | Yes |
+| A file | The same file | Yes |
 
-Outside a flow, for example in Agent Chats, only the surface decides.
+For example, a surface gives access to the folder "Inspection reports", but the flow has only one file from this folder. Then the agent cannot use the folder or the file through this surface. Add the whole folder to the flow, or give the surface access to that one file.
 
-For more information, see [Storage](Storage).
+Outside a flow, for example in Agent Chats, only the surface decides. For more information, see [Storage](Storage).
 
 ## How it works with other parts
 

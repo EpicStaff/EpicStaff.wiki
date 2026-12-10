@@ -1,6 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/flows/pages/flows-list-page/, frontend/src/app/features/flows/components/import-flow-options-popover/, frontend/src/app/features/flows/components/import-result-dialog/, frontend/src/app/features/flows/components/import-review-dialog/, frontend/src/app/shared/services/export-options-dialog/, src/django_app/tables/import_export/strategies/graph.py -->
-# How to export and import a flow
+This page shows how to export a flow to a file and how to import it into an organization.
 
 ## Export a flow
 
@@ -33,10 +33,11 @@ Result: EpicStaff shows "Export started. Follow it in Exports and imports." When
 2. Click **Import**.
 3. Select the file.
 4. If EpicStaff shows **Review Import**, open each code block and read the code.
-5. Click **Import**.
-6. When the import is done, read the list of **Created** and **Reused** items.
-7. Open each imported model configuration and select its provider key.
-8. Open each **Schedule Trigger** of the flow and turn on **Is active**.
+5. In **Review Import**, open each model configuration and check its address and its secrets.
+6. Click **Import**.
+7. When the import is done, read the list of **Created** and **Reused** items.
+8. Open each imported model configuration and select its provider key.
+9. Open each **Schedule Trigger** of the flow and turn on **Is active**.
 
 Result: the flow is on the **Flows** page.
 

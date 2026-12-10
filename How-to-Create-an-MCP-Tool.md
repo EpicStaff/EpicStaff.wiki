@@ -1,13 +1,11 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/tools/components/mcp-tool-dialog/, src/django_app/tables/models/mcp_models.py -->
-# How to create an MCP tool
-
 An MCP tool is a tool on an external server. EpicStaff calls it with the Model Context Protocol (MCP). Each MCP tool in EpicStaff is one tool on one server.
 
 ## Before you start
 
 - Get the address of the MCP server and the name of the tool on it.
-- If the server needs a key, save the key as a [secret](How-to-Save-a-Provider-Key-as-a-Secret).
+- If the server needs a key, save the key as a [secret](How-to-Create-a-Secret-and-Change-Its-Value).
 - Your role must allow you to create tools.
 
 ## Steps

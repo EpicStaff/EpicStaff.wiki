@@ -1,11 +1,9 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/role-base-access/pages/overview-page/users-tab/, frontend/src/app/features/role-base-access/components/create-user-dialog/, frontend/src/app/features/role-base-access/components/create-membership-dialog/, src/django_app/rbac/governance/memberships.py -->
-# How to add a member
-
 A member is a user inside an organization. This page shows how to do two things:
 
 - A superadmin creates an account for a new user and adds the user to organizations.
-- An organization administrator adds a user who already has an account to an organization.
+- A member with the **Org Admin** role adds a user who already has an account to an organization.
 
 ## Create an account for a new user
 
@@ -31,6 +29,8 @@ Result: the user can log in and work in the selected organizations.
 > Note: EpicStaff does not send an email to the user. EpicStaff also does not make the user change the password. The user changes it with **Change password** on their profile.
 
 > Note: The **Make Superadmin** switch gives the user full access to all organizations. A superadmin does not need organizations in the table.
+
+> Note: If EpicStaff cannot load the organizations, the dialog shows an error and **Retry**. Until the organizations load, you can create only a superadmin.
 
 ## Add an existing user to an organization
 

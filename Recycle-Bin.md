@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/recycle-bin/, src/django_app/tables/views/recycle_bin_views.py, src/django_app/tables/views/recycle_bin_mixins.py, src/django_app/tables/services/recycle_bin/ -->
-# Recycle Bin
-
 The Recycle Bin is where deleted items stay before EpicStaff deletes them permanently. While an item is in the Recycle Bin, you can restore it.
 
 ## Why you need it
@@ -36,12 +34,13 @@ The page shows how many days the items stay, and **Days left** shows the time fo
 
 ## Restore and delete permanently
 
-- To restore an item, your role needs the **Create** permission for its kind. If an item with the same name exists, EpicStaff gives the restored item a new name, for example with "#2".
+- To restore an item, your role needs the **Create** permission for its kind.
+- If an item with the same name exists, EpicStaff gives the restored item a new name, for example "Reports #2". A secret or a webhook trigger gets a name such as "reports-2", because these names cannot contain "#". A voice channel keeps its name.
 - Only a superadmin can delete an item permanently or empty the Recycle Bin. You cannot undo this.
 
 ## How it works with other parts
 
-- [Storage](Storage), [Flows](Flows), [Agents](Agents), [Tools](Tools) and [secrets](AI-Models) send their deleted items here.
+- [Storage](Storage), [Flows](Flows), [Agents](Agents), [Tools](Tools) and [secrets](Secrets) send their deleted items here.
 - [Roles and permissions](Roles-and-Permissions) decide who can see and restore items.
 
 ## Step-by-step instructions

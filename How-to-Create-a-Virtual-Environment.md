@@ -1,6 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/virtual-environments/components/venv-dialog/, frontend/src/app/features/virtual-environments/models/venv.model.ts -->
-# How to create a virtual environment
+This page shows how to create a virtual environment with the Python libraries that your code needs.
 
 ## Before you start
 
@@ -21,5 +21,7 @@
 Result: EpicStaff builds the virtual environment. When it is ready, EpicStaff shows a message and the card has no status label.
 
 > Note: The name can contain letters, digits, spaces, `_` and `-`.
+
+> Note: With **Custom**, EpicStaff takes the library from the custom libraries of your organization, not from PyPI. See [How to upload a custom library](How-to-Upload-a-Custom-Library).
 
 > Note: In **Specification**, you can allow a range of versions instead of one version, for example `>=1.0,<2.0`.

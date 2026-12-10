@@ -1,7 +1,5 @@
 <!-- page-type: concept -->
 <!-- covers: frontend/src/app/features/key-value-tables/, src/django_app/tables/models/key_value_models.py, src/crew/services/graph/nodes/key_value_node.py -->
-# Key-value tables
-
 A key-value table keeps values under keys. Flows read and write it with the **Key-Value** node, and you can also edit the values by hand. It is on the **Key-Value Tables** tab of **Storage**.
 
 ## Why you need them

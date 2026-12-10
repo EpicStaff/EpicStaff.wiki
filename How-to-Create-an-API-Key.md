@@ -1,7 +1,5 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/role-base-access/pages/profile-page/api-keys-tab/, frontend/src/app/features/role-base-access/components/create-api-key-dialog/, frontend/src/app/features/role-base-access/pages/overview-page/api-keys-tab/, src/django_app/rbac/identity/api_keys/ -->
-# How to create an API key
-
 An API key lets another system use EpicStaff in your name. For example, the system that receives maintenance requests can run a flow for each new request. The key acts as you, with your permissions, in the organization where you created it.
 
 ## Before you start
@@ -27,4 +25,4 @@ Result: the key is on the **API Keys** tab of your profile.
 
 > Note: When you change your password, EpicStaff revokes all your API keys.
 
-> Note: On the **API Keys** tab of the [Administration](Administration) page, an administrator can see the keys of all members, and revoke or delete them.
+> Note: A member with the **Org Admin** role can see the keys of all members on the [Administration](Administration) page. On its **API Keys** tab, this member can revoke or delete them.

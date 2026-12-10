@@ -1,7 +1,5 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/role-base-access/pages/overview-page/roles-tab/, frontend/src/app/features/role-base-access/components/create-role-dialog/, frontend/src/app/features/role-base-access/components/copy-role-dialog/, frontend/src/app/features/role-base-access/components/permissions-table/, src/django_app/rbac/governance/roles.py -->
-# How to create a custom role
-
 A custom role is a role that an organization creates for itself. For example, a role for the people who only run the flows of the logistics department.
 
 ## Before you start

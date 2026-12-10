@@ -1,12 +1,14 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/key-value-tables/components/, src/django_app/tables/models/key_value_models.py -->
-# How to create a key-value table
+This page shows how to create a key-value table for your flows, and how to add an entry to it by hand.
 
-## Before you start
+## Create a key-value table
+
+### Before you start
 
 - Your role must have the **Create** permission for **Key-Value Tables**.
 
-## Steps
+### Steps
 
 1. In the sidebar, click **Storage**.
 2. Click the **Key-Value Tables** tab.
@@ -18,6 +20,8 @@
 Result: the table is in the list of **Tables**. A flow can now use it with the **Key-Value** node.
 
 ## Add an entry by hand
+
+### Steps
 
 1. Click the table.
 2. Click **Add entry**.

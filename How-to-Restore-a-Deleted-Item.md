@@ -1,6 +1,6 @@
 <!-- page-type: how-to -->
 <!-- covers: frontend/src/app/features/recycle-bin/components/, frontend/src/app/features/recycle-bin/utils/recycle-bin-messages.util.ts, src/django_app/tables/services/recycle_bin/restore_service.py -->
-# How to restore a deleted item
+This page shows how to restore a deleted item from the Recycle Bin.
 
 ## Before you start
 

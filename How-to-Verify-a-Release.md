@@ -1,10 +1,10 @@
 <!-- page-type: setup -->
 <!-- covers: .github/workflows/publish_release.yml, .github/workflows/build-and-push.yml, .github/scripts/build_release_bundle.py -->
-# How to verify a release
+This page shows how to check that the files and the images of an EpicStaff release are the files and images that EpicStaff published.
 
-Each release of EpicStaff is signed. Verify a release before you install it on a server. This page shows how to check:
+Each release of EpicStaff is signed. Verify a release before you install it on a server. You can check:
 
-- The signature of the files of the release: the release bundle, `docker-compose.yaml` and `.env.example`.
+- The signature of the files of the release: the release bundle, `docker-compose.yaml` and `default.env.example`.
 - The signature of each image.
 - The software bill of materials (SBOM) of each image. It lists the software in the image.
 
@@ -20,6 +20,13 @@ GitHub Actions signs each image and each file of a release with Sigstore cosign.
 The commands on this page accept only these two files. They also accept a release that started from a tag or from a manual start on a branch. Only a release makes signatures. Other starts of these files make no signature.
 
 Verify the files first. `docker-compose.yaml` decides which images EpicStaff runs. A changed copy can point to an older image that has a correct signature.
+
+## What the release page contains
+
+- `epicstaff-vX.Y.Z.tar.gz`: the release bundle. It contains `INSTALL.md`, `src/docker-compose.yaml` with the digest of each image, the files that the containers use, and the setup tool.
+- `docker-compose.yaml`: the same file as in the bundle.
+- `default.env.example`: the file `src/.env.example` of the release. GitHub changes the name of the file when it puts the file on the release page. The content does not change.
+- A `.sigstore.json` file for each of these three files. It holds the signature.
 
 ## Before you start
 
@@ -40,7 +47,7 @@ Verify the files first. `docker-compose.yaml` decides which images EpicStaff run
      docker-compose.yaml
    ```
 
-3. Verify `.env.example`. Use the same command with `.env.example.sigstore.json` and `.env.example`.
+3. Verify `default.env.example`. Use the same command with `default.env.example.sigstore.json` and `default.env.example`.
 4. If you install from the release bundle, verify the bundle. Replace `vX.Y.Z` with the tag of the release:
 
    ```bash
