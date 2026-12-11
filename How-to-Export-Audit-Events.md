@@ -12,9 +12,14 @@ This page shows how to save the rows of the **Audit** page as a file. For exampl
 2. Click the **Sessions** tab or the **User Actions** tab.
 3. Click **Filters**.
 4. Set the filters, for example a **Date** and a **Flow**.
+
+<p align="center"><img src="images/audit-filters-steps.png" width="800" alt="The Audit page with the tabs, the Filters button and two set filters."></p>
+
 5. Click **Apply filters**.
 6. Open the menu of **Export**.
 7. Click **Export as JSON** or **Export as CSV**.
+
+<p align="center"><img src="images/audit-export.png" width="800" alt="The Audit page with two filters set and the Export menu open."></p>
 
 Result: your browser downloads the file with the rows that match the filters.
 

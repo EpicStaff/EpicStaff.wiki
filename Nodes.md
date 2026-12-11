@@ -1,8 +1,12 @@
 <!-- page-type: concept -->
-<!-- covers: frontend/src/app/visual-programming/core/constants/node-menu-groups.ts, frontend/src/app/visual-programming/components/node-panels/, frontend/src/app/visual-programming/components/flow-graph-context-menu/, src/crew/services/graph/nodes/, src/crew/services/graph/subgraphs/ -->
+<!-- covers: frontend/src/app/visual-programming/core/constants/node-menu-groups.ts, frontend/src/app/visual-programming/components/node-panels/, frontend/src/app/visual-programming/components/flow-graph-context-menu/, src/crew/services/graph/nodes/, src/crew/services/graph/subgraphs/, frontend/src/app/visual-programming/core/helpers/storage-grants.util.ts -->
 A node is one element of a flow. Each node does one kind of work, for example it runs an agent, runs your own code or takes the text out of a file. To add a node, right-click the canvas of the flow editor and select the node in the node menu.
 
 Each node has a **Node Name**. Most nodes read the [domain](Domain) through their **Input List** and write their result to their **Output Variable Path**.
+
+<p align="center"><img src="images/node-menu.png" width="800" alt="The node menu with the Core and Flows tabs and groups of nodes."></p>
+
+The node menu has the tabs **Core** and **Flows** (1) and a search field (2). The key combination next to a node (3) adds that node without the menu.
 
 ## Start and End
 
@@ -20,11 +24,11 @@ In both nodes, the **Surface** field adds local surfaces or other surfaces for t
 
 ## Data & Code
 
-- **Python Node**: runs your own Python code. EpicStaff stores the return value of the function `main` at the **Output Variable Path**. The node can use **Secrets**, a **Virtual environment** and the files of the flow with **File access**. **Code timeout** is the time limit for one run of the code. See [How to write a Python node](How-to-Write-a-Python-Node) and the [Python code reference](Python-Code-Reference).
+- **Python Node**: runs your own Python code. EpicStaff stores the return value of the function `main` at the **Output Variable Path**. The node can use **Secrets**, a **Virtual environment** and the files of the flow with **File access**. **Code timeout** is the time limit each time the code runs. See [How to write a Python node](How-to-Write-a-Python-Node) and the [Python code reference](Python-Code-Reference).
 - **Knowledge Retriever**: finds the relevant parts of a knowledge collection. Select the collection in **Knowledge Collection** and its RAG in **RAG**, and write the **Query**. A RAG is search that gives the agent the relevant parts of the documents.
-- **Key-Value**: reads, writes or deletes entries of a key-value table. Select the table in **Table** and the action in **Mode**: **Read**, **Write** or **Delete**. Each **Key** has its own **Variable path** in the domain.
-- **File Extractor**: takes the text out of a file. It reads PDF, DOCX, DOC, CSV, JSON and plain text files. It reads other files as plain text.
-- **Audio to text**: changes the speech in an audio or video file into text. The text shows which speaker said each part.
+- **Key-Value**: reads, writes or deletes entries of a key-value table. Select the table in **Table** and the action in **Mode**: **Read**, **Write** or **Delete**. Each **Key** has its own **Variable path** in the domain. The field adds `variables.` by itself, so enter only the rest of the path, for example `status`.
+- **File Extractor**: takes the text out of files. Each row of the **Input List** reads the Storage path of one file from the domain. The file must be added to the flow. See [How to add files to a flow](How-to-Add-Files-to-a-Flow). The node writes the text of each file at the **Output Variable Path**, under the name in **Arguments**. It reads PDF, DOCX, CSV, JSON and plain text files, and other files that contain text. It cannot read .doc files from old versions of Word.
+- **Audio to text**: changes the speech in an audio or video file into text. EpicStaff splits the text into parts at each pause of more than 1.5 seconds. It marks the parts `SPEAKER_00` and `SPEAKER_01` in turn. These marks do not identify the real speakers.
 
 ### When the search of a Knowledge Retriever fails
 
@@ -94,6 +98,9 @@ The canvas does not show if **Separate session** is on. Open the node to see it.
 ## Step-by-step instructions
 
 - [How to create a flow](How-to-Create-a-Flow)
+- [How to run a flow](How-to-Run-a-Flow)
 - [How to branch a flow with a Classification Decision Table](How-to-Branch-a-Flow-with-a-Classification-Decision-Table)
+- [How to write a Python node](How-to-Write-a-Python-Node)
 - [How to start a flow with a webhook trigger](How-to-Start-a-Flow-with-a-Webhook-Trigger)
+- [How to start a flow from Telegram](How-to-Start-a-Flow-from-Telegram)
 - [How to start a flow on a schedule](How-to-Start-a-Flow-on-a-Schedule)

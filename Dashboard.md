@@ -16,25 +16,29 @@ The Dashboard shows only the data of the organization that you work in now.
 
 ## Before it is available
 
-The Dashboard is on by default. Your administrator can turn it off for the whole installation with the setting `DASHBOARD_ENABLED=false` in the `.env` file. Then nobody sees the Dashboard, and the **Dashboard** permission is not in the table of permissions.
+The Dashboard is on by default. The person who installed EpicStaff can turn it off for the whole installation. To do this, they set `DASHBOARD_ENABLED=false` in `src/.env` and run `docker compose up -d` in the `src` folder. Then nobody sees the Dashboard, and the **Dashboard** permission is not in the table of permissions.
 
 ## The tabs of the page
 
-- **Overview**: the main numbers of the period in cards: **Sessions**, **Error rate**, **Active triggers** and **Tokens**. Below them are a chart of the sessions by status and the list of active triggers. **Resources** shows the totals of the organization, for example the numbers of **Agents**, **Flows** and **Files**.
+The tabs (1) are at the top of the page.
+
+- **Overview**: the main numbers of the period in cards (3): **Sessions**, **Error rate**, **Active triggers** and **Tokens**. Below them are a chart of the sessions by status and the list of active triggers. **Resources** shows the totals of the organization, for example the numbers of **Agents**, **Flows** and **Files**.
 - **Sessions**: the sessions of the period, by status and over time. **Duration per flow** shows how many times each flow ran, how many sessions ended without an error and how long they took. **Sessions by trigger** shows how the sessions started.
-- **Tokens**: the token usage and the **Estimated cost** of the period. **Usage by flow** and **Usage by source** show which flows and which users or systems used the tokens. **Knowledge indexing** shows the tokens that indexing used.
+- **Tokens**: the token usage and the **Estimated cost** of the period. **Usage by flow** and **Usage by source** show which flows and which users or systems used the tokens. **Knowledge indexing** shows the tokens that indexing used for the current knowledge collections. This card shows all time, not the period.
+
+<p align="center"><img src="images/dashboard.png" width="800" alt="The Overview tab of the Dashboard with the tabs, the period and Export, and the four main cards."></p>
 
 Most cards compare their number with the period before. On the **Sessions** tab, **All**, **Live** and **Test** select the session type. For more information, see [Sessions](Sessions#session-type).
 
 ## Period and export
 
-**Date** sets the period, with a start date and an end date. By default, the period is the last 14 days. The dates are in UTC. The charts show the data by day, by month or by year, as the length of the period requires.
+**Date** (2) sets the period, with a start date and an end date. By default, the period is the last 14 days. The dates are in UTC. The charts show the data by day, by month or by year, as the length of the period requires.
 
-**Export** downloads the data of the open tab as a CSV file.
+**Export** (2) downloads the data of the open tab as a CSV file.
 
 ## When the data updates
 
-EpicStaff makes the data of the Dashboard on a schedule. It is not live data. Under the title, the page shows "Updated …" and the time of the next update, "next update at …". Before the first update, the page shows "Your first report is being prepared".
+EpicStaff makes most data of the Dashboard on a schedule. Only **Live now** shows the sessions that run at this moment. It updates every 30 seconds. Under the title, the page shows "Updated …" and the time of the next update, "next update at …". Before the first update, the page shows "Your first report is being prepared".
 
 A member with the **Org Admin** role sets the schedule in **Dashboard updates**. This field is in the settings of the organization on the [Administration](Administration) page. The choices are:
 

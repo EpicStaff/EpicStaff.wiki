@@ -27,26 +27,45 @@ The fallback model helps when the main model is not available. For example, the 
 
 The gear icon **Additional Settings** next to **Required Setup** opens more settings of the agent. The dialog has these tabs:
 
-- **Voice**: the voice model of the agent and its voice. The agent needs a voice model for [Agent Chats](Agent-Chats). You select the provider in **Voice Provider**, and then the model configuration of that provider.
-- **Execution**: limits for the work of the agent, for example **Maximum Iterations**, **Maximum Retry Limit** and **Tool Timeout (seconds)**.
+- **Voice**: the voice model of the agent and its voice. The agent needs a voice model for [Agent Chats](Agent-Chats). You select the provider in **Voice Provider**, and then the model configuration of that provider. The list shows only existing configurations. See [Create a voice configuration](How-to-Create-a-Model-Configuration#create-a-voice-configuration).
+- **Execution**: limits for the work of the agent. See [Limits of an agent](#limits-of-an-agent).
 - **Advanced**: the **Prompt Caching** switch.
 
-Prompt caching is only for Claude models from Anthropic, Bedrock, Vertex AI or Azure AI. Claude keeps the unchanged start of the prompts of the agent for five minutes, so the next calls cost less. It does not change the answers. EpicStaff shows the **Advanced** tab only when the main model or the fallback model of the agent can use prompt caching.
+Prompt caching is only for Claude models from Anthropic, Bedrock, Vertex AI or Azure AI. Claude keeps the unchanged start of the prompts of the agent for five minutes, so the next calls cost less. The first call costs 25% more for the input. A repeated call within five minutes costs 5–10% of the input price. Prompt caching does not change the answers. EpicStaff shows the **Advanced** tab only when the main model or the fallback model of the agent can use prompt caching. When you change the agent to a model without prompt caching, the tab is hidden and prompt caching is off.
+
+Unlike the page of the agent, the dialog does not save each change. Click **Save changes** to save the settings of all tabs.
+
+## Limits of an agent
+
+The **Execution** tab of **Additional Settings** has these limits. A new agent starts with the default values.
+
+| Setting | What it limits | Range | Default |
+|---|---|---|---|
+| **Maximum Iterations** | The number of iterations of the agent before it stops. | 1–90 | 15 |
+| **Maximum Execution Time (minutes)** | The time that the agent works before it stops. | 1–30 | 10 |
+| **Maximum Requests Per Minute (RPM)** | The number of requests to the model in one minute. | 1–240 | 30 |
+| **Maximum Retry Limit** | How many times the agent tries a failed request again. | 0–10 | 3 |
+| **Schema Max Retries** | How many times the agent tries again when its answer does not match the necessary structure. | 0–20 | 2 |
+| **Maximum Tool Calls** | The number of tool calls that the agent can make. | 1–300 | 15 |
+| **Tool Timeout (seconds)** | How long the agent waits for the result of one tool call. | 10–1800 | 300 |
+| **Maximum Consecutive Failures** | The number of failed tool calls in a row before the agent stops. | 1–20 | 3 |
 
 ## The Agents page
 
 The left side of the page has three sections:
 
-- **Agents**: your agents. You can put them in groups.
-- **Shared Surfaces**: the surfaces that many agents can use.
-- **Storage**: the files of your organization.
+- **Agents** (1): your agents. You can put them in groups. **Create group** in the menu of the list or of an agent makes a group. **Move to group** in the menu of an agent puts the agent into a group. It shows when at least one group exists. **Rename** and **Ungroup** in the menu of a group change it. The filter icon above the list hides sections. Its tooltip is **Filter branches**.
+- **Shared Surfaces** (2): the surfaces that many agents can use.
+- **Storage** (2): the files of your organization.
 
-Click an agent to see and edit it. The menu of an agent has these items:
+Click an agent to see and edit it. The menu of an agent (3) has these items:
 
-- **Duplicate**: makes a copy of the agent.
+- **Duplicate**: makes a copy of the agent, for example "Inspection report reader #2". If the agent has its own surfaces, you also need the **Create** permission for **Surfaces**.
 - **View details**: shows who created the agent and who changed it last.
 - **Export**: saves the agent to an export file.
-- **Delete**: deletes the agent.
+- **Delete**: moves the agent and its agent surfaces to the [Recycle Bin](Recycle-Bin). The delete takes the agent out of all Agent Nodes, Task Nodes and voice channels. A restore does not put it back into them. See [What happens when you delete](Recycle-Bin#what-happens-when-you-delete).
+
+<p align="center"><img src="images/agents-page.png" width="800" alt="The Agents page with the Agents, Shared Surfaces and Storage sections on the left and the menu of an agent open."></p>
 
 The menu of the **Agents** section has **Import**, to add agents from an export file, and **Export…**, to export agents.
 

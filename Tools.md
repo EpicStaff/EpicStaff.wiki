@@ -14,14 +14,18 @@ A model alone knows only what is in its prompt. Tools connect an agent with your
 
 ## The Tools page
 
-The **Tools** page has two tabs:
+The **Tools** page has two tabs (1):
 
-- **Custom**: the built-in tools and the custom tools. A built-in tool has the label **Built in**.
+- **Custom**: the built-in tools and the custom tools. A built-in tool has the label **Built in** (2).
 - **MCP**: the MCP tools.
 
-On both tabs, you can search, filter, sort and mark tools as favorites. You can also put labels on tools. The menu of a tool has **Show used places**, which shows where the tool is used.
+<p align="center"><img src="images/tools-page.png" width="800" alt="The Tools page with the Custom tab open and the menu of one tool card."></p>
 
-With **Export** and **Import**, you can move tools to another organization or another EpicStaff.
+On both tabs, you can search, filter, sort and mark tools as favorites. You can also put labels on tools. The menu of a tool has **Show used places** (3), which shows where the tool is used. **Duplicate** in the menu makes a copy of the tool. **Bulk Actions** works on many tools at once, for example **Delete All Unused** deletes the tools that nothing uses.
+
+With **Export** and **Import**, you can move tools to another organization or another EpicStaff. See [Import and export](Import-and-Export).
+
+When you delete a tool, it moves to the [Recycle Bin](Recycle-Bin). If surfaces use the tool, EpicStaff tells you how many first. The delete takes the tool out of all agent surfaces, shared surfaces and local surfaces. A restore does not put it back into them. See [What happens when you delete](Recycle-Bin#what-happens-when-you-delete).
 
 ## How agents get tools
 
@@ -31,7 +35,7 @@ An agent can call a tool only when one of its [surfaces](Surfaces) contains the 
 
 - [Surfaces](Surfaces) give tools to agents.
 - [Virtual environments](Virtual-Environments) give a custom tool the Python libraries that it needs.
-- [Secrets](Secrets) give a tool the keys of other systems, without showing the keys in the code.
+- [Secrets](Secrets) give a tool the credentials of other systems, without showing them in the code.
 
 ## Step-by-step instructions
 

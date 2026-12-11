@@ -11,15 +11,20 @@ This page shows how to create an agent with a model and instructions, so that yo
 
 1. In the sidebar, click **Agents**.
 2. Click **Create agent**.
-3. In **Agent Name**, enter a name, for example "Inspection report reader".
+
+<p align="center"><img src="images/agents-create-button.png" width="800" alt="The Agents page with the Create agent button."></p>
+
+3. In **Agent Name**, enter a name, for example "Inspection report reader". The name must be unique in your organization.
 4. Press Enter.
-5. Look at **Model configuration**. If it shows **Use Default**, the agent uses the default model for agents.
-6. If the agent must use a different model, select its model configuration in **Model configuration**.
-7. Optional: in **Fallback LLM**, select a fallback model.
-8. In **About this Agent**, describe the agent for your team.
-9. Under **Instructions**, click **Create Markdown**.
-10. Write how the agent must work, for example "Find each defect in the report and list it with its location."
-11. Give the agent tools, files or knowledge collections with a surface. See [How to give an agent access with a surface](How-to-Give-an-Agent-Access-with-a-Surface).
+5. If the agent must use a model other than the default model for agents, select its model configuration in **Model configuration**.
+6. Optional: in **Fallback LLM**, select a fallback model.
+7. In **About this Agent**, describe the agent for your team.
+8. Under **Instructions**, click **Create Markdown**.
+
+<p align="center"><img src="images/create-agent-page.png" width="800" alt="The page of a new agent with its name, the model configuration and the Create Markdown buttons for instructions."></p>
+
+9. Write how the agent must work, for example "Find each defect in the report and list it with its location."
+10. Give the agent tools, files or knowledge collections with a surface. See [How to give an agent access with a surface](How-to-Give-an-Agent-Access-with-a-Surface).
 
 Result: the agent is in the **Agents** section on the left side of the page. You can use it in a flow.
 
@@ -31,4 +36,4 @@ Result: the agent is in the **Agents** section on the left side of the page. You
 
 > Note: For a Claude model from Anthropic, Bedrock, Vertex AI or Azure AI, the **Advanced** tab of **Additional Settings** has **Prompt Caching**. For more information, see [Agents](Agents#additional-settings).
 
-> Note: An agent needs a voice model for Agent Chats. The voice model is on the **Voice** tab of **Additional Settings**.
+> Note: An agent needs a voice model for Agent Chats. The voice model is on the **Voice** tab of **Additional Settings**. The tab shows only existing voice configurations. See [Create a voice configuration](How-to-Create-a-Model-Configuration#create-a-voice-configuration).

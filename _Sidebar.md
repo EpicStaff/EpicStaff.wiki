@@ -11,6 +11,7 @@
 
 - [Administration](Administration)
 - [Roles and permissions](Roles-and-Permissions)
+- [Permissions reference](Permissions-Reference)
 - [Dashboard](Dashboard)
 - [How to add a member](How-to-Add-a-Member)
 - [How to create a custom role](How-to-Create-a-Custom-Role)
@@ -46,11 +47,13 @@
 
 ## Flows
 
+- [Tutorial: Build your first flow](Tutorial-Build-Your-First-Flow)
 - [Flows](Flows)
 - [Domain](Domain)
 - [Nodes](Nodes)
 - [Sessions](Sessions)
 - [Python code reference](Python-Code-Reference)
+- [Keyboard shortcuts reference](Keyboard-Shortcuts-Reference)
 - [How to create a flow](How-to-Create-a-Flow)
 - [How to run a flow](How-to-Run-a-Flow)
 - [How to branch a flow with a Classification Decision Table](How-to-Branch-a-Flow-with-a-Classification-Decision-Table)

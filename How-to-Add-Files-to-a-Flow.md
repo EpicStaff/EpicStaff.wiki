@@ -16,7 +16,10 @@ A flow can use only the files and folders that you add to it. An agent in the fl
 1. Open the flow in the flow editor.
 2. Click **Add files**.
 3. Select the check box of each file or folder for the flow.
+
 4. Click the save icon at the top of the dialog. Its tooltip is **Save changes**.
+
+<p align="center"><img src="images/select-files-from-storage.png" width="800" alt="The Select Files From Storage dialog in the flow editor with one folder and one file selected."></p>
 
 Result: EpicStaff shows "Files updated successfully". The flow has these files.
 
@@ -34,4 +37,6 @@ Result: the selected flows have the file or the folder.
 
 > Note: When you add a folder, the flow has all files in it, also the files that you add to the folder later.
 
-> Note: **View details** of a file shows the flows that use it, under **USED IN FLOWS**. **Remove from flow** there takes the file out of a flow.
+> Note: **View details** of a file shows the flows that use it, under **USED IN FLOWS**. **Remove from flow** (1) there takes the file out of a flow.
+
+<p align="center"><img src="images/file-details.png" width="430" alt="The details of a file with the flows that use it."></p>

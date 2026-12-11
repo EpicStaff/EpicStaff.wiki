@@ -10,7 +10,7 @@ Some people cannot use a computer while they work. For example, a technician at 
 
 - A Twilio account with a phone number. Twilio is the service that connects the phone calls with EpicStaff.
 - The **Account SID** and the **Auth Token** of the Twilio account. EpicStaff keeps the **Auth Token** in a [secret](Secrets).
-- An agent with a voice model. The **Realtime Agent** list shows only these agents. You set the voice model of an agent on the **Voice** tab of its [additional settings](Agents#additional-settings).
+- An agent with a voice model. The **Realtime Agent** list shows the agents that have voice settings. You set the voice model of an agent on the **Voice** tab of its [additional settings](Agents#additional-settings). First, [create a voice configuration](How-to-Create-a-Model-Configuration#create-a-voice-configuration).
 - A public address of your EpicStaff server with `https`. Twilio sends the calls to this address.
 
 A voice channel does not need a webhook trigger.
@@ -28,7 +28,7 @@ If the public address is not `https`, the tab shows a warning above the list.
 
 ## Online and offline
 
-The **Online** switch on the card makes the channel online or offline. EpicStaff refuses the calls to an offline channel. When you turn off the switch, EpicStaff asks for a confirmation. Click **Take offline**. To change the switch, your role needs the **Edit** permission for voice channels.
+The **Online** switch on the card makes the channel online or offline. EpicStaff refuses the calls to an offline channel. When you turn off the switch, EpicStaff asks for a confirmation with **Take offline**. To change the switch, your role needs the **Edit** permission for voice channels.
 
 ## The phone number in Twilio
 
@@ -36,7 +36,7 @@ When you save a channel with a phone number, EpicStaff sets the number in Twilio
 
 ## Delete a voice channel
 
-When you delete a voice channel, it moves to the [Recycle Bin](Recycle-Bin). You can restore it from the **Voice channels** tab there.
+When you delete a voice channel, it moves to the [Recycle Bin](Recycle-Bin). You can restore it from the **Voice channels** tab there. If the secret with the Auth Token is also in the Recycle Bin, restore the secret first. After a restore, check the phone number of the channel. EpicStaff removes the number if your Twilio account no longer has it or another channel uses it now.
 
 ## How it works with other parts
 

@@ -11,9 +11,13 @@ Models, tools and other systems need keys and passwords. With a secret, you do n
 Secrets are on the **Secrets** tab of **Settings**. The list has these columns:
 
 - **NAME**: the name of the secret.
-- **PREVIEW**: the last four characters of the value, after `••••`. If the value has fewer than nine characters, the column shows only `••••••••`.
-- **USED BY**: how many items use the secret. Click the number to open **Secret Usage**. It shows the items in four groups: **Flows**, **Tools**, **Model Configurations** and **Channels**. **Channels** are voice channels and webhook triggers.
+- **PREVIEW** (1): the last four characters of the value, after `••••`. If the value has fewer than nine characters, the column shows only `••••••••`.
+- **USED BY** (2): how many items use the secret. Click the number to open **Secret Usage**. It shows the items in four groups: **Flows**, **Tools**, **Model Configurations** and **Channels**. **Channels** are voice channels and webhook triggers. To find the secrets that nothing uses, select **Unused** in the filter of **USED BY**.
 - **UPDATED**: when the secret changed last.
+
+The edit icon (3) of a secret changes its value. See [How to create a secret and change its value](How-to-Create-a-Secret-and-Change-Its-Value).
+
+<p align="center"><img src="images/secrets.png" width="800" alt="The list of secrets with the name, preview, usage and update time of each secret."></p>
 
 If **USED BY** shows **Used** with no number, you do not have access to the items that use the secret. A member who can create secrets, but cannot view them, sees no list.
 
@@ -24,7 +28,7 @@ If **USED BY** shows **Used** with no number, you do not have access to the item
 - A **Telegram Trigger** node reads the bot key from a secret, in **Telegram bot key**.
 - A voice channel reads the **Auth Token** of Twilio from a secret.
 - An MCP tool sends a secret to its server, in **Auth**.
-- The code of a **Python Node**, a **Webhook Trigger** node and a custom tool reads the secrets that are selected in **Secrets**. The code calls `get_secret("name")`.
+- The code of a **Python Node**, a **Webhook Trigger** node and a custom tool reads the secrets that are selected in **Secrets**. The code before and after the table of a **Classification Decision Table** node also reads secrets. The code calls `get_secret("name")`.
 
 When code prints or returns the value of a secret, EpicStaff shows `[REDACTED]` in its place. EpicStaff also hides the values of secrets that a tool of an agent opens, in the view of the session.
 

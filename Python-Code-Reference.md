@@ -15,7 +15,7 @@ For the procedures, see:
 | `get_secret(name)` | The value of a secret, as text. See [Secrets](#secrets). |
 | `session_id` | The number of the session. It is not available when you test the code with **Run test**. |
 | `org_id` | The number of your organization. |
-| `state` | Only in a **Python Node**, and only when the code contains the word `state`. A dict with `variables`, the whole domain, and `state_history`. It is not available when you test the code with **Run test**. |
+| `state` | Only in a **Python Node** or a **Webhook Trigger** node, and only when the code contains the word `state`. A dict with `variables`, the whole domain, and `state_history`. It is not available when you test the code with **Run test**. |
 | `DotDict`, `DotList`, `DotObject` | The classes of the arguments of `main`. In a `DotDict`, you can read a key as an attribute, for example `request.status` in place of `request["status"]`. |
 
 The storage object is not available without an import. See [Storage](#storage).
@@ -48,7 +48,7 @@ In a **Python Node**, EpicStaff writes the return value to the **Output Variable
 | Output Variable Path | What EpicStaff does |
 |---|---|
 | Empty | It does not store the return value. |
-| A path, for example `variables.request_check` | It writes the return value to this path. It creates the missing parts of the path. |
+| A path, for example `variables.request_check` | It writes the return value to this path. It creates the missing parts of the path. If the path already holds a dict and the return value is a dict, EpicStaff adds the keys to it. The old keys stay. |
 | `variables` only | If the return value is a dict, it adds each key of the dict to the domain. Other return values are not stored. |
 
 ## Code timeout
@@ -65,7 +65,7 @@ In a **Python Node**, EpicStaff writes the return value to the **Output Variable
 
 - The code can read only the secrets that are selected in **Secrets** of the node or the tool.
 - `get_secret` has no default value. If the secret is not available, the code stops with an error. See [Messages](#messages).
-- Write the name of the secret in quotes, for example `get_secret("Maintenance system key")`. EpicStaff checks these names when you save the node or the tool.
+- Write the name of the secret in quotes, for example `get_secret("Ticket system key")`. EpicStaff checks these names when you save the node or the tool.
 - In a production installation, EpicStaff replaces the value of a secret with `[REDACTED]` in the output of the code.
 
 ## Storage
@@ -84,6 +84,7 @@ A path starts at the top folder of the **Files** tab of Storage, for example `Pr
 |---|---|---|
 | **Python Node** | The files and folders of the flow. See [How to add files to a flow](How-to-Add-Files-to-a-Flow). | The actions that are selected in **File access**: **Read**, **Write** and **Delete**. |
 | **Python Node** | The folder of the session, `sessions/<session_id>/`. | All actions. |
+| **Webhook Trigger** node | The files and folders of the flow. | The actions that are selected in **File access**. |
 | Custom tool with **Enable Storage** | The files of the surfaces of the agent that calls the tool, and the folder of the session. | — |
 | Custom tool without **Enable Storage** | No files. | — |
 

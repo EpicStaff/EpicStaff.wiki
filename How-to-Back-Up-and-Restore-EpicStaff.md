@@ -2,11 +2,14 @@
 <!-- covers: src/docker-compose.yaml, src/env.yaml, .github/release-bundle/INSTALL.md, docs/plugins/operator/enable-plugins.md -->
 This page shows how to make a backup of the data of EpicStaff and how to restore it.
 
-EpicStaff keeps its data in Docker volumes and its passwords in the file `src/.env`. A full backup has both. Make a backup before each upgrade. The commands on this page are for Linux and macOS.
+EpicStaff keeps its data in Docker volumes and its passwords in the file `src/.env`. A full backup has both. Make a backup before each upgrade.
+
+The commands on this page are for a terminal on Linux or macOS. On Windows, run them in Git Bash. Before the commands, run `export MSYS_NO_PATHCONV=1` in the same Git Bash window. Without it, Git Bash changes the paths in the commands, and the backup fails.
 
 ## What to back up
 
 - `src/.env`. It holds the passwords of the databases. Without this file, EpicStaff cannot open a restored database. Keep the copy private.
+- The folder `src/nginx/certs`, if nginx gives HTTPS. It holds the certificates. Without them, nginx does not start.
 - The volumes in the table below.
 
 | Volume | What it holds |
@@ -15,8 +18,8 @@ EpicStaff keeps its data in Docker volumes and its passwords in the file `src/.e
 | `rustfs_data` | The object storage: the files of Storage, the avatars and the content of the documents of knowledge collections. |
 | `sandbox_venvs` | The virtual environments and the custom libraries. |
 | `media_data` | The files that EpicStaff gives out under the address `/media`. |
-| `opensearch_data` | The audit events, when the audit trail is on. |
-| `auditor_data` | The audit exports, when the audit trail is on. |
+| `opensearch_data` | The audit events, when the session audit or the user audit is on. |
+| `auditor_data` | The audit exports, when the session audit or the user audit is on. |
 | `redis_data` | The data of the Redis service. |
 | `chat_pgdata` | The database of Conversations, when Conversations is on. |
 | `plugins_pgdata` | The databases of the plugins, when plugins are on. |
@@ -76,10 +79,12 @@ A volume of a feature that you never turned on can be missing. Use only the name
    done
    ```
 
-5. Copy `src/.env` to the backup folder:
+5. Copy `src/.env` and the certificates to the backup folder:
 
    ```bash
    cp .env "$BACKUP_DIR/src.env"
+   mkdir -p "$BACKUP_DIR/certs"
+   cp -r nginx/certs/. "$BACKUP_DIR/certs/"
    ```
 
 6. Start EpicStaff again:
@@ -88,7 +93,7 @@ A volume of a feature that you never turned on can be missing. Use only the name
    docker compose up -d
    ```
 
-Result: the backup folder has one `.tgz` file for each volume and the file `src.env`.
+Result: the backup folder has one `.tgz` file for each volume, the file `src.env` and the folder `certs`.
 
 > Note: The backup holds all data and all passwords of EpicStaff. Keep it in a safe place.
 
@@ -96,7 +101,7 @@ Result: the backup folder has one `.tgz` file for each volume and the file `src.
 
 ### Before you start
 
-- Have the backup folder with the `.tgz` files and `src.env`.
+- Have the backup folder with the `.tgz` files, `src.env` and `certs`.
 - To go back to an earlier release after an upgrade, use the folder of that release. For an installation from the source, go to the tag of that release with `git checkout`.
 
 > [!WARNING]
@@ -111,11 +116,12 @@ Result: the backup folder has one `.tgz` file for each volume and the file `src.
    docker compose down
    ```
 
-3. Put back the copy of `src/.env`:
+3. Put back the copy of `src/.env` and the certificates:
 
    ```bash
    BACKUP_DIR="$HOME/epicstaff-backup"
    cp "$BACKUP_DIR/src.env" .env
+   cp -r "$BACKUP_DIR/certs/." nginx/certs/
    ```
 
 4. If the volumes `crew_pgdata`, `sandbox_venvs`, `media_data` and `opensearch_data` do not exist, create them:
@@ -146,6 +152,8 @@ Result: the backup folder has one `.tgz` file for each volume and the file `src.
    docker compose up -d
    ```
 
+Result: EpicStaff starts with the data of the backup. Next, [check the restore](#check-the-restore).
+
 > Note: Restore the databases of the plugins only as a copy of the `plugins_pgdata` volume. Do not restore them with `psql` or `pg_restore`.
 
 ## Check the restore
@@ -160,6 +168,6 @@ Result: the backup folder has one `.tgz` file for each volume and the file `src.
 3. Open **Flows** and make sure that your flows are there.
 4. In **Storage**, open the **Files** tab and download a file.
 5. In **Storage**, open the **Knowledge** tab and open a document of a knowledge collection.
-6. If the audit trail is on, open **Audit** and make sure that the events are there.
+6. If the session audit or the user audit is on, open **Audit** and make sure that the events are there.
 
 Result: EpicStaff shows the data of the moment of the backup.

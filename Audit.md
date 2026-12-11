@@ -8,7 +8,7 @@ Organizations must often prove who did what and when. For example, an inspector 
 
 ## Before it is available
 
-The session audit trail and the user audit trail are optional features. Your administrator turns them on with the setup tool of EpicStaff. See [How to install EpicStaff](How-to-Install-EpicStaff). You see a tab only if the feature is on and your role has the **View** permission for it. The **Sessions** tab needs **Flow Session Audit**. The **User Actions** tab needs **User Actions Audit**.
+The session audit trail and the user audit trail are optional features. The person who installs EpicStaff turns them on with the setup tool. See [How to install EpicStaff](How-to-Install-EpicStaff). You see a tab only if the feature is on and your role has the **View** permission for it. The **Sessions** tab needs **Flow Session Audit**. The **User Actions** tab needs **User Actions Audit**.
 
 ## Session audit
 
@@ -16,11 +16,13 @@ The **Sessions** tab shows each session with its nodes and their events. Each ro
 
 ## User audit
 
-The **User Actions** tab shows who changed what, and when. Each row shows the **User**, the **Action**, for example **Created**, **Updated** or **Moved to Recycle Bin**, and the item that changed. If a member used an API key, the row shows the name of the key.
+The **User Actions** tab shows who changed what, and when. It also shows who logged in, who logged out and who failed to log in. Each row shows the **User**, the **Action**, for example **Created**, **Updated** or **Moved to Recycle Bin**, and the item that changed. If a member used an API key, the row shows the name of the key.
 
 ## Filters and presets
 
-On both tabs, **Filters** finds the rows that you need, for example by date, by flow or by status. You can save the filters as a preset. A preset in **My Presets** is only for you. A preset in **Shared Presets** is for all members.
+On both tabs, **Filters** (1) finds the rows that you need, for example by date, by flow or by status. The filters in use show above the rows (2). You can save the filters as a preset. A preset in **My Presets** (3) is only for you. A preset in **Shared Presets** is for all members. **Create & apply preset** (4) saves the filters as a preset. **Apply filters** (5) uses the filters without a preset. **Move to Shared Presets** in the menu of your preset makes it available to all members. The search field above the rows searches all fields.
+
+<p align="center"><img src="images/audit-filters.png" width="800" alt="The Audit page with the filters of the Sessions tab open."></p>
 
 ## Audit visibility
 

@@ -76,9 +76,18 @@ Result: cosign shows `Verified OK` for each file.
      ghcr.io/epicstaff/django_app@sha256:<digest-from-compose-file>
    ```
 
-3. Do steps 1–2 again for each `ghcr.io/epicstaff` image.
+3. To verify all images at once, run this command in the folder of `docker-compose.yaml`:
 
-Result: cosign shows the details of the signature. If the signature is not correct, cosign shows an error.
+   ```bash
+   grep -oE 'ghcr\.io/epicstaff/[^"[:space:]]+@sha256:[0-9a-f]{64}' docker-compose.yaml | sort -u | while read -r image; do
+     cosign verify \
+       --certificate-identity-regexp "^https://github.com/EpicStaff/EpicStaff/\.github/workflows/build-and-push\.yml@refs/(tags/v[0-9]+\.[0-9]+\.[0-9]+|heads/.+)$" \
+       --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+       "$image" > /dev/null && echo "OK $image" || echo "FAILED $image"
+   done
+   ```
+
+Result: cosign shows the details of the signature. If the signature is not correct, cosign shows an error. The command for all images shows `OK` or `FAILED` for each image.
 
 ## Read the SBOM of an image
 
@@ -93,6 +102,6 @@ Result: cosign shows the details of the signature. If the signature is not corre
      | jq -r '.payload | @base64d | fromjson | .predicate' > django_app.spdx.json
    ```
 
-Result: The file `django_app.spdx.json` contains the SBOM of the image in the SPDX format.
+Result: the file `django_app.spdx.json` contains the SBOM of the image in the SPDX format.
 
 Next, [install EpicStaff](How-to-Install-EpicStaff) from the verified files.

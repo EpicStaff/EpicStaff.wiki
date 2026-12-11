@@ -27,7 +27,7 @@ The names of the settings do not always match the names of the services. Use thi
 
 Some settings need more information:
 
-- `opensearch` runs only when the audit trail is on. `OPENSEARCH_JAVA_OPTS` sets the Java memory of OpenSearch. This memory is a part of `OPENSEARCH_MEMORY`.
+- `opensearch` runs only when the session audit or the user audit is on. `OPENSEARCH_JAVA_OPTS` sets the Java memory of OpenSearch. This memory is a part of `OPENSEARCH_MEMORY`.
 - Redis uses at most 75% of `REDIS_MEMORY` for its data. Above that, Redis refuses to write.
 - `chat` runs only when Conversations is on. `plugins_db` and `es_plugins` run only when plugins are on.
 - `SANDBOX_WORKER_PIDS` sets the number of processes of `sandbox_worker`. The default is `4096`.
@@ -38,11 +38,17 @@ The file `src/env.yaml` lists all these settings. The other services have fixed 
 
 On a server, the setup tool sets the memory limits from the memory of the server. It keeps some memory free for the operating system: 1 GB, or 10% of the memory if that is more. It does not change the fixed limits or the CPU settings.
 
-1. Open a terminal in the `EpicStaff` folder.
-2. Run the setup tool with production settings:
+1. Open a terminal in the folder of your installation: `EpicStaff`, or `epicstaff-vX.Y.Z` for a release bundle.
+2. Run the setup tool with production settings. On Linux and macOS:
 
    ```bash
    docker run --rm -it --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/repo" -w /repo python:3.12.10-slim sh -c "pip install -q --user --disable-pip-version-check pyyaml==6.0.3 && python scripts/envtool.py --setup"
+   ```
+
+   On Windows, in PowerShell:
+
+   ```powershell
+   docker run --rm -it -v "${PWD}:/repo" -w /repo python:3.12.10-slim sh -c "pip install -q --root-user-action=ignore --disable-pip-version-check pyyaml==6.0.3 && python scripts/envtool.py --setup"
    ```
 
 3. In the setup tool, choose `Tune performance and limits`.
@@ -55,7 +61,7 @@ On a server, the setup tool sets the memory limits from the memory of the server
    docker compose up -d
    ```
 
-Result: The containers start again with the new limits. The setup tool shows how much memory the containers get and how much stays free.
+Result: the containers start again with the new limits. The setup tool shows how much memory the containers get and how much stays free.
 
 The setup tool does not set a limit below a minimum for each service. The limits of `django_app` and `chat` always follow the number of their workers. The setup tool does not make them smaller.
 
@@ -78,6 +84,8 @@ The setup tool does not set a limit below a minimum for each service. The limits
    cd src
    docker compose up -d
    ```
+
+Result: the containers start again with the new limit.
 
 ## Logs of the containers
 

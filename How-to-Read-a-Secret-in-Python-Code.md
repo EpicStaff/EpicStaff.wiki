@@ -7,6 +7,8 @@ For example, the code needs the key of the maintenance system to send a request 
 ## Before you start
 
 - Save the value as a secret. See [How to create a secret and change its value](How-to-Create-a-Secret-and-Change-Its-Value).
+- Your role must have the **View** and **Use** permissions for **Secrets**. Without **Use**, you cannot select secrets, and code that reads secrets is read-only.
+- For a **Python Node**, your role must have the **Edit** permission for **Flows**. For a custom tool, it must have the **Edit** permission for **Tools**. See [Permissions reference](Permissions-Reference#what-each-task-needs).
 
 ## Read a secret in a Python node
 
@@ -15,16 +17,19 @@ For example, the code needs the key of the maintenance system to send a request 
 1. Open the flow in the flow editor.
 2. Open the **Python Node**.
 3. In **Secrets**, select each secret that the code reads.
-4. In the code, call `get_secret` with the name of the secret in quotes.
-5. Click **Save**.
+4. Below the list of secrets, click **Save**.
+5. In the code, call `get_secret` with the name of the secret in quotes.
+6. Click **Save**.
 
 ```python
 def main(request_text):
-    key = get_secret("Maintenance system key")
+    key = get_secret("Ticket system key")
     headers = {"Authorization": "Bearer " + key}
     # Send the request with these headers to the maintenance system.
     return {"status": "ok"}
 ```
+
+<p align="center"><img src="images/python-secret.png" width="800" alt="A Python node with one selected secret, a get_secret call in the code and the Save button."></p>
 
 Result: each time the code runs, `get_secret` gives the value of the secret as text.
 
@@ -38,8 +43,11 @@ Result: each time the code runs, `get_secret` gives the value of the secret as t
 2. Click the **Custom** tab.
 3. Open the custom tool.
 4. In **Secrets**, select each secret that the code reads.
-5. In the code, call `get_secret` with the name of the secret in quotes.
-6. Click the save icon (✓) at the top of the dialog.
+5. Below the list of secrets, click **Save**.
+6. In the code, call `get_secret` with the name of the secret in quotes.
+7. Click the save icon (✓) at the top of the dialog.
+
+<p align="center"><img src="images/custom-tool-secret.png" width="800" alt="A custom tool with one selected secret and a get_secret call in the code."></p>
 
 Result: each time an agent calls the tool, `get_secret` gives the value of the secret as text.
 

@@ -25,10 +25,6 @@ A server also needs these:
 - If nginx gives HTTPS, a certificate for this address.
 - If you turn on plugins, a DNS record and a certificate for all names under the domain of the plugins.
 
-## Before you start
-
-- Find the release that you want on the [Releases](https://github.com/EpicStaff/EpicStaff/releases) page. Its tag looks like `vX.Y.Z`.
-
 ## Install EpicStaff on your own computer
 
 The development settings are only for a test on your own computer. Do not use them on a server.
@@ -52,9 +48,13 @@ The development settings are only for a test on your own computer. Do not use th
 6. If you turned on plugins, open `http://epicstaff.localhost` in your browser.
 7. If you did not turn on plugins, open `http://localhost` in your browser.
 8. Create your account on the sign-up page. This first account becomes the superadmin.
-9. Enter a name for your organization.
+9. In **Organization Name**, enter a name for your organization.
+10. Click **Continue**.
+11. Click **Start working**.
 
-Result: EpicStaff shows its main page. Next, [set up your first AI model](How-to-Set-Up-Your-First-AI-Model).
+Result: EpicStaff opens the **Agents** page. Next, [set up your first AI model](How-to-Set-Up-Your-First-AI-Model).
+
+> Note: In step 11, **Set up organizations** opens the **Organizations** tab of [Administration](Administration) instead.
 
 The command does these things:
 
@@ -72,6 +72,12 @@ EpicStaff then runs in the terminal and shows the logs of its services. To see t
 ## Install EpicStaff on a server from the release bundle
 
 The release bundle is the file `epicstaff-vX.Y.Z.tar.gz` on the page of each release. It contains everything that a server needs to run the release. Docker downloads the images of the release and builds nothing.
+
+### Before you start
+
+- Find the release that you want on the [Releases](https://github.com/EpicStaff/EpicStaff/releases) page. Its tag looks like `vX.Y.Z`.
+
+### Steps
 
 1. From the [Releases](https://github.com/EpicStaff/EpicStaff/releases) page, download `epicstaff-vX.Y.Z.tar.gz` and `epicstaff-vX.Y.Z.tar.gz.sigstore.json`.
 2. [Verify the release bundle](How-to-Verify-a-Release).
@@ -93,9 +99,17 @@ The release bundle is the file `epicstaff-vX.Y.Z.tar.gz` on the page of each rel
 7. In your browser, open the public address of EpicStaff.
 8. Log in with the email address and the password of the superadmin.
 
+> Note: The command also creates your first organization, with the name `Organization`. To use another name, add `--org-name "<name>"` to the command. You can rename the organization later on the **Organizations** tab of **Administration**.
+
 > Note: `INSTALL.md` uses the same setup tool as the steps below. It also tells you where to put the certificates when nginx gives HTTPS.
 
 ## Install EpicStaff on a server from the source
+
+### Before you start
+
+- Find the release that you want on the [Releases](https://github.com/EpicStaff/EpicStaff/releases) page. Its tag looks like `vX.Y.Z`.
+
+### Steps
 
 1. On the server, download the source of EpicStaff:
 
@@ -154,6 +168,8 @@ The release bundle is the file `epicstaff-vX.Y.Z.tar.gz` on the page of each rel
 
 Result: EpicStaff shows its main page. Next, [set up your first AI model](How-to-Set-Up-Your-First-AI-Model).
 
+> Note: The command also creates your first organization, with the name `Organization`. To use another name, add `--org-name "<name>"` to the command. You can rename the organization later on the **Organizations** tab of **Administration**.
+
 > Note: If `INSTANCE_PREFIX` in `src/.env` is not empty, put its value in front of each volume name, for example `branch-crew_pgdata`.
 
 > Note: If a superadmin already exists, `create_superadmin` shows `Superadmin already exists - nothing to do.`
@@ -165,10 +181,10 @@ Result: EpicStaff shows its main page. Next, [set up your first AI model](How-to
   - `HTTPS, nginx holds the certificate (in src/nginx/certs)`
   - `HTTPS, a load balancer or proxy in front holds the certificate`
   - `Plain HTTP (LAN or VPN, no domain)`
-- The features: Conversations, the session audit trail, the user audit trail and plugins. If plugins cannot work with your public address, the tool tells you why.
+- The features: Conversations, the session audit trail, the user audit trail and plugins. If you turn on plugins, the tool also asks for the address of the plugins. Then it tells you which DNS record to make. If plugins cannot work with your public address, the tool tells you why.
 - `Release tag to pull (IMAGE_TAG)`: the tag of the release, for example `vX.Y.Z`. The tool does not accept `latest`.
 - `Retention`: how long EpicStaff keeps finished sessions, the chats of Conversations and audit events. The choices are `Keep forever`, `30 days`, `90 days`, `180 days` and `365 days`. A member with the **Org Admin** role can change it for their organization.
-- `Adjust advanced settings (server size, code time limit, logging, memory limits)?`: the default answer is no. Then the tool selects the server size from the number of CPUs.
+- `Adjust advanced settings (server size, code time limit, logging, memory limits)?`: the default answer is no. Then the tool selects the server size from the number of CPUs and the memory, and shows it.
 
 The tool always fits the memory limits of the containers to the memory of the server. If they do not fit, it shows `Memory limits do not fit` and asks `Continue anyway?`. If you answer no, it asks for the features and the server size again.
 
@@ -188,6 +204,15 @@ The load balancer must set `X-Forwarded-Proto` and add the address of the client
 ## Use the signed images of a release
 
 Each release has signed images and signed files. To check the signatures before you start EpicStaff, see [How to verify a release](How-to-Verify-a-Release).
+
+The `docker-compose.yaml` of the release names each image of EpicStaff by its digest. So EpicStaff runs exactly the images that you verified. The release bundle contains this file.
+
+An installation from the source names the images by the tag in `IMAGE_TAG`. To use the digests of the release in it, do these steps before step 7 of [Install EpicStaff on a server from the source](#install-epicstaff-on-a-server-from-the-source):
+
+1. Download `docker-compose.yaml` of the release and [verify it](How-to-Verify-a-Release#verify-the-files-of-the-release).
+2. Copy it to `src/docker-compose.yaml` in the `EpicStaff` folder. Use the file of the same release as the tag that you checked out.
+
+Before the next upgrade, put back the file of the repository. See [Upgrade EpicStaff on a server from the source](How-to-Upgrade-EpicStaff#upgrade-epicstaff-on-a-server-from-the-source).
 
 ## Stop, start and remove EpicStaff
 

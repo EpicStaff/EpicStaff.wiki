@@ -10,11 +10,17 @@ This page shows how to create a virtual environment with the Python libraries th
 
 1. In the sidebar, click **Virtual Environments**.
 2. Click **Create virtual environment**.
+
+<p align="center"><img src="images/venv-create-button.png" width="800" alt="The Virtual Environments page with the Create virtual environment button."></p>
+
 3. In **Name**, enter a name, for example "spreadsheet tools".
 4. Click **+ Add library**.
 5. In **Library Name**, enter the name of the library.
 6. If the library must have one version, enter it in **Version**, for example `2.31.0`.
 7. If the library is a custom library of your organization, select **Custom** in its row.
+
+<p align="center"><img src="images/create-virtual-environment.png" width="800" alt="The Create virtual environment dialog with one library from PyPI and one custom library."></p>
+
 8. Do steps 4–7 again for each library.
 9. Click **Create virtual environment**.
 

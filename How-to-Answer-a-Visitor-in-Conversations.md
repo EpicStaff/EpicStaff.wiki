@@ -13,13 +13,15 @@ This page shows how an operator takes over a website chat from the bot and answe
 3. Click **Take over**.
 4. Enter your answer in **Type a message…**.
 5. Click **Send**.
-6. When the question is answered, click **Resolve**.
+6. When you have answered the question, click **Resolve**.
 
 Result: the website chat moves to **Closed**. The next message of the visitor starts a new website chat.
 
-> Note: On an **Ongoing** desk, click **Done** instead of **Resolve**. The bot takes the website chat back, and it stays open.
+<p align="center"><img src="images/conversation-answer-steps.png" width="800" alt="An operator answers a visitor in the conversations of a desk: the website chat in In progress, the message field, Send and Resolve."></p>
 
-> Note: To give the website chat back to the bot before it is answered, click **Hand Back to Bot**.
+> Note: On an **Ongoing** desk, the button is **Done** instead of **Resolve**. The bot takes the website chat back, and it stays open. **Close conversation** closes it. Then the next message of the visitor starts a new website chat, and you cannot open the closed one again.
+
+> Note: On a **Support** desk, you can give the website chat back to the bot before you answer. Use **Hand Back to Bot** in the menu (⋯) of the website chat.
 
 > Note: **Mine** shows only the website chats that you took over.
 

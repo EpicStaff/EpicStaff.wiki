@@ -10,12 +10,16 @@ A flow often needs to remember something between sessions or share it with other
 
 One key and its value is an entry. The key is text, up to 512 characters. The value can be any JSON value, for example a number, a text, a list or an object.
 
+**Create** (1) adds a table. **Add entry** (2) adds an entry by hand.
+
 The table shows these columns:
 
 - **Key**
 - **Value**
-- **Modified By**: the flow and the session that changed the value last. **Manual edit** means that a person changed it by hand.
+- **Modified By** (3): the flow and the session that changed the value last. **Manual edit** means that a person changed the value by hand, or that the session that wrote it was deleted.
 - **Updated**: when the value changed last.
+
+<p align="center"><img src="images/key-value-table.png" width="800" alt="A key-value table with entries that flows wrote and one entry edited by hand."></p>
 
 ## How flows use them
 
@@ -23,14 +27,14 @@ The **Key-Value** node works with one table. In **Mode**, you select what it doe
 
 - **Read** copies values from the table into the domain.
 - **Write** stores values from the domain in the table.
-- **Delete** removes keys from the table.
+- **Delete** deletes entries from the table.
 
-For more information, see [Nodes](Nodes).
+For more information, see [Nodes](Nodes#data--code).
 
 ## How it works with other parts
 
 - The [domain](Domain) is where the **Key-Value** node reads and writes the values in a flow.
-- When you delete a table, it moves to the **Recycle Bin**. If **Key-Value** nodes use the table, EpicStaff tells you first.
+- When you delete a table, it moves to the [Recycle Bin](Recycle-Bin). If **Key-Value** nodes use the table, EpicStaff tells you first. The delete takes the table out of these nodes, and their flows cannot run until you select a table in each node. A restore does not put the table back into the nodes. See [What happens when you delete](Recycle-Bin#what-happens-when-you-delete).
 
 ## Step-by-step instructions
 
