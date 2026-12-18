@@ -9,7 +9,7 @@ A **Telegram Trigger** node uses a Telegram bot and a webhook trigger. Telegram 
 - Get the bot key from Telegram.
 - [Create a secret](How-to-Create-a-Secret-and-Change-Its-Value) with the bot key.
 - Create a second secret for the webhook trigger. Its value can contain only letters, digits, `_` and `-`, and up to 256 characters.
-- Make sure that the public address of your EpicStaff server starts with `https` and is reachable from the internet. EpicStaff refuses `localhost` and private addresses. If the address is wrong, EpicStaff does not save a webhook trigger for Telegram. See [Set the public address](How-to-Upgrade-EpicStaff#set-the-public-address).
+- Make sure that the public address of your EpicStaff server starts with `https` and is reachable from the internet. EpicStaff refuses `localhost` and private addresses. If the address is wrong, EpicStaff does not save a webhook trigger for Telegram. See [What the setup tool asks](How-to-Install-EpicStaff#what-the-setup-tool-asks).
 - Your role must have the **Edit** and **Use** permissions for **Flows**. Without **Use**, the node menu does not show the trigger nodes.
 - Your role must have the **Create** permission for **Webhooks**.
 - To select the secrets, your role must have the **View** and **Use** permissions for **Secrets**. See [Permissions reference](Permissions-Reference#what-each-task-needs).

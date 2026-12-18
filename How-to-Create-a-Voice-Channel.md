@@ -11,7 +11,7 @@ For more information about voice channels, see [Voice channels](Voice-Channels).
 - [Create a secret](How-to-Create-a-Secret-and-Change-Its-Value) with the **Auth Token**.
 - [Create a voice configuration](How-to-Create-a-Model-Configuration#create-a-voice-configuration) in the **Voice** section of **AI Models**.
 - Select the voice configuration on the **Voice** tab of the [additional settings](Agents#additional-settings) of an agent.
-- Make sure that the public address of your EpicStaff server starts with `https`. See [Set the public address](How-to-Upgrade-EpicStaff#set-the-public-address).
+- Make sure that the public address of your EpicStaff server starts with `https`. See [What the setup tool asks](How-to-Install-EpicStaff#what-the-setup-tool-asks).
 - Your role must allow you to create voice channels.
 - To select the secret, your role must have the **View** and **Use** permissions for **Secrets**. See [Permissions reference](Permissions-Reference#what-each-task-needs).
 
@@ -48,4 +48,4 @@ Result: the card of the channel shows the agent, the phone number and the **Voic
 | "This phone number is already used by another voice channel." | A phone number can belong to one voice channel only. Select another number. |
 | "Channel saved but <number> is not a number on this Twilio account, so its webhook was not configured." | Check the **Account SID**, then select a number of this account. |
 | "Channel saved but the Twilio phone numbers failed to load, so the webhook was not configured." | Check the **Account SID** and the **Auth Token**, then save the channel again. |
-| "Channel saved but webhook configuration on Twilio failed. Check that its webhook URL is reachable." | Make sure that the [public address](How-to-Upgrade-EpicStaff#set-the-public-address) of EpicStaff starts with `https` and is reachable from the internet. Then save the channel again. |
+| "Channel saved but webhook configuration on Twilio failed. Check that its webhook URL is reachable." | Make sure that the [public address](How-to-Install-EpicStaff#what-the-setup-tool-asks) of EpicStaff starts with `https` and is reachable from the internet. Then save the channel again. |

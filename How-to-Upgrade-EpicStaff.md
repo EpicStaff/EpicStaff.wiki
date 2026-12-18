@@ -1,5 +1,5 @@
 <!-- page-type: setup -->
-<!-- covers: .github/release-bundle/INSTALL.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py, src/django_app/django_app/settings/webhook.py -->
+<!-- covers: .github/release-bundle/INSTALL.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py -->
 This page shows how to move EpicStaff to a newer release.
 
 After the upgrade, EpicStaff runs the published images of the new release. The steps are different for an installation on your own computer, on a server from the source, and on a server from the release bundle. For the installations, see [How to install EpicStaff](How-to-Install-EpicStaff).
@@ -73,7 +73,7 @@ On a server, EpicStaff already runs the published images of a release. `IMAGE_TA
    ```
 
 6. In the setup tool, choose `Add missing settings`. The tool makes the passwords and keys that the new settings need.
-7. If the tool shows `needs a value` for a setting, set it in `src/.env`. For `WEBHOOK_PUBLIC_BASE_URL`, see [Set the public address](#set-the-public-address).
+7. If the tool shows `needs a value` for a setting, set it in `src/.env`. The release notes tell you which value it needs.
 8. If you use the digests of the release, [verify](How-to-Verify-a-Release#verify-the-files-of-the-release) the `docker-compose.yaml` of the new release. Then copy it to `src/docker-compose.yaml`. See [Use the signed images of a release](How-to-Install-EpicStaff#use-the-signed-images-of-a-release).
 9. Download the images of the release and start EpicStaff again:
 
@@ -109,7 +109,7 @@ Each release bundle unpacks into its own folder, `epicstaff-vX.Y.Z`. Copy your s
 
 6. Run the setup tool with production settings, as in step 4 above.
 7. In the setup tool, choose `Add missing settings`.
-8. If the tool shows `needs a value` for a setting, set it in `src/.env`. For `WEBHOOK_PUBLIC_BASE_URL`, see [Set the public address](#set-the-public-address).
+8. If the tool shows `needs a value` for a setting, set it in `src/.env`. The release notes tell you which value it needs.
 9. Start EpicStaff from the new folder:
 
    ```bash
@@ -123,27 +123,9 @@ Result: EpicStaff starts with the new release. It updates the database when it s
 
 > Note: On Windows, the copy commands are in `INSTALL.md` in the release bundle.
 
-## Set the public address
-
-On a server, the setup tool cannot make a value for `WEBHOOK_PUBLIC_BASE_URL`. If the setting is missing, `Add missing settings` only adds the line `# WEBHOOK_PUBLIC_BASE_URL=<enter your value>` to `src/.env`. Until you set the value, no service of EpicStaff starts.
-
-1. Open `src/.env` in a text editor.
-2. Find the line `# WEBHOOK_PUBLIC_BASE_URL=<enter your value>`.
-3. Remove `# ` at the start of the line.
-4. Replace `<enter your value>` with the public address of the server, for example `https://epicstaff.example.com`.
-5. Save the file.
-
-The public address has the scheme, the host and, only if necessary, the port. It has no path. Usually, it is the same address as `DJANGO_FRONTEND_BASE_URL` in the same file. The setup tool gives both settings the same value on a new server.
-
-Telegram and Twilio need a public address with `https`. If you use your own tunnel, it must send only the paths `/webhooks/` and `/voice/` to EpicStaff. Set `WEBHOOK_PUBLIC_BASE_URL` to the address of the tunnel.
-
 ## If something goes wrong
 
 | Message or problem | What to do |
 |---|---|
 | `required variable … is missing a value` | A setting is missing or empty in `src/.env`, and no service starts. Run the setup tool, choose `Add missing settings`, and set the settings that it shows after `needs a value`. |
-| `required variable WEBHOOK_PUBLIC_BASE_URL is missing a value` | [Set the public address](#set-the-public-address). |
-| `WEBHOOK_PUBLIC_BASE_URL='…' must be this server's public address …` | Change the value to the scheme, the host and, only if necessary, the port. Remove the path, for example `https://epicstaff.example.com`. |
-| `opensearch` stays unhealthy on the first start | Wait. On the first start, OpenSearch can need more than five minutes. |
-| A webhook trigger with a list of allowed senders refuses all requests | Add the load balancer or the tunnel to `NGINX_TRUSTED_PROXIES`. See [Behind a load balancer](How-to-Install-EpicStaff#behind-a-load-balancer). |
 | The databases do not accept the passwords | The setup tool did not find your old `src/.env`. Copy the old `src/.env` to the new folder. |

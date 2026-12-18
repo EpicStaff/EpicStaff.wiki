@@ -1,5 +1,5 @@
 <!-- page-type: setup -->
-<!-- covers: scripts/install.sh, scripts/install.ps1, .github/release-bundle/INSTALL.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py, src/django_app/rbac/management/commands/create_superadmin.py, src/django_app/rbac/identity/first_setup_mode.py -->
+<!-- covers: scripts/install.sh, scripts/install.ps1, .github/release-bundle/INSTALL.md, src/docker-compose.yaml, src/.env.example, src/env.yaml, scripts/envtool.py, src/django_app/rbac/management/commands/create_superadmin.py, src/django_app/rbac/identity/first_setup_mode.py, src/django_app/django_app/settings/webhook.py -->
 This page shows how to install EpicStaff with Docker, how to stop and remove it, and what to do when the installation fails.
 
 EpicStaff runs in Docker on a computer or a server that you control. There are three ways to install it:
@@ -176,7 +176,7 @@ Result: EpicStaff shows its main page. Next, [set up your first AI model](How-to
 
 ### What the setup tool asks
 
-- `Public URL of this deployment`: the public address that people use to open EpicStaff, for example `https://epicstaff.example.com`. Webhook triggers and voice channels use the same address.
+- `Public URL of this deployment`: the public address that people use to open EpicStaff, for example `https://epicstaff.example.com`. Webhook triggers and voice channels use the same address. The tool writes it to `DJANGO_FRONTEND_BASE_URL` and `WEBHOOK_PUBLIC_BASE_URL` in `src/.env`. The address has the scheme, the host and, only if necessary, the port. It has no path. Telegram and Twilio need an address with `https`.
 - `How do users reach it?`: the choices are:
   - `HTTPS, nginx holds the certificate (in src/nginx/certs)`
   - `HTTPS, a load balancer or proxy in front holds the certificate`
@@ -189,6 +189,8 @@ Result: EpicStaff shows its main page. Next, [set up your first AI model](How-to
 The tool always fits the memory limits of the containers to the memory of the server. If they do not fit, it shows `Memory limits do not fit` and asks `Continue anyway?`. If you answer no, it asks for the features and the server size again.
 
 The tool makes all passwords and keys and writes them to `src/.env`. Keep this file private and make a backup of it. The databases use the passwords in this file.
+
+> Note: If you use your own tunnel, it must send only the paths `/webhooks/` and `/voice/` to EpicStaff. Set `WEBHOOK_PUBLIC_BASE_URL` to the address of the tunnel.
 
 > Note: You can run the setup tool again later. It can change the features, change the limits, add the settings that a newer release needs, or start again. It keeps the passwords of the databases.
 
@@ -258,6 +260,7 @@ Then delete the folder of the installation.
 | `./EpicStaff already exists.` | Run the install command from another folder, or remove the `EpicStaff` folder. |
 | `The Docker volume crew_pgdata already exists` | Someone installed EpicStaff on this computer before. To keep the data, start the earlier installation with its own `src/.env`. To start from zero, delete the old volumes with `docker volume rm crew_pgdata sandbox_venvs media_data opensearch_data`. This deletes all data. |
 | `required variable … is missing a value` | A setting is missing or empty in `src/.env`. Run the setup tool and choose `Add missing settings`, as in [How to upgrade EpicStaff](How-to-Upgrade-EpicStaff). Then set the settings that it shows after `needs a value`. Until then, no service starts. |
+| `WEBHOOK_PUBLIC_BASE_URL='…' must be this server's public address …` | Change the value in `src/.env` to the scheme, the host and, only if necessary, the port. Remove the path, for example `https://epicstaff.example.com`. |
 | `… does not exist: create it first by running without --update` | `src/.env` does not exist. Run the setup tool with `--setup`. |
 | `--setup asks questions: run it in a terminal` | Run the setup tool in a terminal. In Docker, use `docker run -it`, as the commands on this page do. |
 | nginx does not start, and HTTPS is on | Put the certificate files in `src/nginx/certs`. The output of `docker compose logs epicstaff-nginx` names the missing file. |
